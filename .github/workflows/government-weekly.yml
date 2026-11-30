@@ -30,6 +30,13 @@ jobs:
           python-version: "3.11"
           cache: "pip"
       - run: pip install -r requirements.txt
+      - name: Write weekly policy news spreadsheet
+        env:
+          WEEK_START: ${{ inputs.week_start }}
+        run: |
+          args=()
+          if [ -n "$WEEK_START" ]; then args+=(--week-start "$WEEK_START"); fi
+          python tools/policy_week_table.py "${args[@]}"
       - name: Validate weekly archive
         run: python -m unittest discover -s tests -p 'test_government_weekly.py'
       - name: Build weekly policy archive
