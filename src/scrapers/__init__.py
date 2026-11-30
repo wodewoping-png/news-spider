@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from .windeurope import WindEuropeScraper
 from .base import BaseScraper
 from .cnpc_news import CNPCRefiningNewsScraper
 from .ccedia import CCEDIAScraper
@@ -65,6 +66,7 @@ from .tgs4c import TGS4COffshoreScraper
 
 
 SCRAPER_REGISTRY: dict[str, type[BaseScraper]] = {
+    "windeurope—news": WindEuropeScraper,
     "pes—wind press releases": PESWindScraper,
     "recyclinginside—recycling & waste news": RecyclingInsideScraper,
     **{f"中国能源产业发展网—{section}": CCEDIAScraper for section in (
