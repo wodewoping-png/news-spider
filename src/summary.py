@@ -13,6 +13,7 @@ from openpyxl.styles import Alignment, Font
 from openpyxl.utils import get_column_letter
 
 from .date_utils import DEFAULT_TIMEZONE
+from .reporting_week import previous_week
 from .storage import FIELDNAMES
 
 
@@ -27,8 +28,7 @@ def _local_today(timezone_name: str) -> date:
 
 def previous_week_bounds(timezone_name: str = DEFAULT_TIMEZONE) -> tuple[date, date]:
     today = _local_today(timezone_name)
-    this_monday = today - timedelta(days=today.weekday())
-    start = this_monday - timedelta(days=7)
+    start = previous_week(today)
     return start, start + timedelta(days=6)
 
 
@@ -38,7 +38,7 @@ def week_bounds(week: str) -> tuple[date, date]:
         raise ValueError("week must use YYYY-Www format, for example 2026-W23")
     year = int(match.group("year"))
     week_number = int(match.group("week"))
-    start = date.fromisocalendar(year, week_number, 1)
+    start = date.fromisocalendar(year, week_number, 5) - timedelta(days=6)
     return start, start + timedelta(days=6)
 
 
@@ -226,7 +226,7 @@ def write_weekly_csv(
     articles, files = load_articles_between(data_dir, start, end)
     output_dir.mkdir(parents=True, exist_ok=True)
     iso = end.isocalendar()
-    output_path = output_dir / f"articles_week_{iso.year}-W{iso.week:02d}.csv"
+    output_path = output_dir / f"articles_week_{iso.year}-W{iso.week:02d}_{start}_{end}.csv"
     detail_for_export(articles).to_csv(output_path, index=False, encoding="utf-8-sig")
     print(f"[weekly] Window: {start} to {end}")
     print(f"[weekly] Read {len(files)} daily file(s), wrote {len(articles)} record(s): {output_path}")

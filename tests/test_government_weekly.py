@@ -46,14 +46,14 @@ class GovernmentWeeklyTests(unittest.TestCase):
                                  "政策分类路径": "政策 > 监管落实型政策 > 正外部性 > 消费端优惠 > 初次购置补贴",
                                  "政策第5级": "初次购置补贴", "政策分类状态": "classified"})
 
-    def test_previous_week_and_monday_validation(self):
-        self.assertEqual(previous_week(date(2026, 10, 19)), date(2026, 10, 12))
-        self.assertEqual(previous_week(date(2026, 10, 21)), date(2026, 10, 12))
-        with tempfile.TemporaryDirectory() as temp, self.assertRaisesRegex(ValueError, "周一"):
+    def test_previous_week_and_saturday_validation(self):
+        self.assertEqual(previous_week(date(2026, 12, 5)), date(2026, 11, 28))
+        self.assertEqual(previous_week(date(2026, 12, 7)), date(2026, 11, 28))
+        with tempfile.TemporaryDirectory() as temp, self.assertRaisesRegex(ValueError, "周六"):
             build_week(Path(temp), date(2026, 10, 13))
 
     def test_combines_seven_days_and_rebuilds_without_duplicate_files(self):
-        start = date(2026, 10, 12)
+        start = date(2026, 11, 28)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             for offset in range(7):
@@ -63,7 +63,7 @@ class GovernmentWeeklyTests(unittest.TestCase):
             self.assertEqual(info["attachment_count"], 2)
             self.assertEqual(info["missing_days"], [])
             self.assertEqual(info["missing_files"], [])
-            self.assertIn("2026-W42_2026-10-12_2026-10-18", str(target))
+            self.assertIn("2026-W49_2026-11-28_2026-12-04", str(target))
             for offset in (0, 1):
                 day = start + timedelta(days=offset)
                 attachment = target / "附件" / day.isoformat() / "国家能源局—通知" / "储能公告_abc" / "储能公告_附件1.pdf"
@@ -86,20 +86,20 @@ class GovernmentWeeklyTests(unittest.TestCase):
             self.assertEqual(len(list((root / "weekly").iterdir())), 1)
 
     def test_missing_daily_archive_is_visible_in_workbook(self):
-        start = date(2026, 10, 12)
+        start = date(2026, 11, 28)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             for offset in range(6):
                 self.write_day(root, start + timedelta(days=offset))
             target, info = build_week(root, start)
-            self.assertEqual(info["missing_days"], ["2026-10-18"])
+            self.assertEqual(info["missing_days"], ["2026-12-04"])
             book = load_workbook(target / "国内政策周汇总.xlsx")
             values = [cell.value for row in book["渠道状态"].iter_rows() for cell in row]
             self.assertIn("daily_missing", values)
             self.assertTrue((target / "附件" / "说明.txt").is_file())
 
     def test_missing_downloaded_attachment_is_not_reported_as_saved(self):
-        start = date(2026, 10, 12)
+        start = date(2026, 11, 28)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             for offset in range(7):
@@ -114,7 +114,7 @@ class GovernmentWeeklyTests(unittest.TestCase):
             self.assertEqual(book["政策汇总"]["G2"].value, 0)
 
     def test_daily_index_and_list_must_have_same_notices(self):
-        start = date(2026, 10, 12)
+        start = date(2026, 11, 28)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             for offset in range(7):

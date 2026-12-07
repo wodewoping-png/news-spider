@@ -4,13 +4,13 @@ The summary commands read daily CSV files from `data/articles-YYYY-MM-DD.csv`.
 
 ## Weekly summary
 
-By default, the weekly command aggregates the previous full week, Monday through Sunday, and writes a CSV to `data/weekly/`.
+By default, the weekly command aggregates the last completed Saturday through Friday period, and writes a CSV to `data/weekly/`.
 
 ```powershell
 python weekly_aggregate.py
 ```
 
-You can also target a specific ISO week or a custom date range:
+You can also target a specific closing Friday’s ISO week or a custom date range:
 
 ```powershell
 python weekly_aggregate.py --week 2026-W23

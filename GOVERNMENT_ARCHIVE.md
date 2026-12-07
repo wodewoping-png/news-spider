@@ -26,10 +26,10 @@ data/government_announcements/YYYY-MM-DD/
 
 ## 每周归档
 
-**Government Policy Weekly Archive** 每周一北京时间 12:00 汇总上周周一至周日（含两端）的每日归档。可手动指定 `week_start`（必须是周一），或运行 `python -m src.government_weekly --week-start 2026-10-12`。周报晚于周一 10:30 的每日任务，以包含周日发布的公告。
+**Government Policy Weekly Archive** 每周六北京时间 20:30 汇总上周六至本周五（含两端）的每日归档。可手动指定 `week_start`（必须是周六），或运行 `python -m src.government_weekly --week-start 2026-11-28`。周报在周六晚间运行，以包含周五的每日清单。
 
 ```text
-data/government_announcements/weekly/2026-W42_2026-10-12_2026-10-18/
+data/government_announcements/weekly/2026-W49_2026-11-28_2026-12-04/
 ├── 国内政策周汇总.xlsx
 ├── 汇总索引.json
 ├── 政策正文/YYYY-MM-DD/渠道/公告名称_哈希/公告.json、正文.txt

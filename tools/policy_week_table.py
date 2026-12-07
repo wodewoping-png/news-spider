@@ -5,12 +5,13 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from src.reporting_week import previous_week
 from openpyxl import Workbook
 
 
 def build(root, start):
-    if start.weekday():
-        raise ValueError("week_start must be a Monday")
+    if start.weekday() != 5:
+        raise ValueError("week_start must be a Saturday")
     book = Workbook()
     sheet = book.active
     sheet.title = "政策新闻"
@@ -59,7 +60,7 @@ def build(root, start):
 if __name__ == "__main__":
     today = datetime.now(ZoneInfo("Asia/Shanghai")).date()
     p = argparse.ArgumentParser()
-    p.add_argument("--week-start", type=date.fromisoformat, default=today - timedelta(days=today.weekday()+7))
+    p.add_argument("--week-start", type=date.fromisoformat, default=previous_week(today))
     p.add_argument("--output-dir", type=Path, default=Path("data/government_announcements"))
     args = p.parse_args()
     print(build(args.output_dir, args.week_start))

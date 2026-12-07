@@ -1,8 +1,11 @@
 name: News Summaries
 
 on:
+  push:
+    branches: [main]
+    paths: ['src/reporting_week.py']
   schedule:
-    - cron: "30 16 * * 0"
+    - cron: "0 12 * * 6"
     - cron: "0 17 1 * *"
   workflow_dispatch:
     inputs:
@@ -16,7 +19,7 @@ on:
           - weekly
           - monthly
       week:
-        description: "Optional ISO week, for example 2026-W23"
+        description: "Optional ISO week containing the closing Friday, for example 2026-W23"
         required: false
         type: string
       month:
@@ -37,7 +40,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' &&
       (github.event.inputs.task == 'weekly' || github.event.inputs.task == 'all') ||
-      github.event.schedule == '30 16 * * 0'
+      github.event.schedule == '0 12 * * 6' || github.event_name == 'push'
     env:
       PYTHONUTF8: "1"
 

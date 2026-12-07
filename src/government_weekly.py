@@ -1,4 +1,4 @@
-"""Build a self-contained Monday policy archive from the preceding seven daily archives."""
+"""Build a self-contained Saturday policy archive from the preceding seven daily archives."""
 from __future__ import annotations
 
 import argparse
@@ -13,6 +13,8 @@ from zoneinfo import ZoneInfo
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 
+from .reporting_week import previous_week
+
 TIMEZONE = ZoneInfo("Asia/Shanghai")
 POLICY_CLASSIFICATION_COLUMNS = ("政策分类路径", "政策第1级", "政策第2级", "政策第3级", "政策第4级", "政策第5级", "政策分类状态", "政策分类依据", "政策分类明细")
 POLICY_COLUMNS = ("公告日期", "渠道", "公告名称", "原文链接", "正文状态", "正文文件", "附件数量", "附件文件夹", "附件下载") + POLICY_CLASSIFICATION_COLUMNS
@@ -20,8 +22,7 @@ ATTACHMENT_COLUMNS = ("公告日期", "渠道", "公告名称", "附件名称", 
 STATUS_COLUMNS = ("归档日期", "渠道", "抓取状态", "列表条目数", "公告数", "错误说明")
 
 
-def previous_week(today: date) -> date:
-    return today - timedelta(days=today.weekday() + 7)
+
 
 
 def checked_file(root: Path, relative: str, prefix: str) -> Path:
@@ -75,10 +76,10 @@ def save_workbook(destination: Path, policies: list[dict], attachments: list[dic
 
 
 def build_week(root: Path, week_start: date) -> tuple[Path, dict]:
-    if week_start.weekday() != 0:
-        raise ValueError("week_start 必须是周一")
+    if week_start.weekday() != 5:
+        raise ValueError("week_start 必须是周六")
     week_end = week_start + timedelta(days=6)
-    label = f"{week_start.isocalendar().year}-W{week_start.isocalendar().week:02d}"
+    label = f"{week_end.isocalendar().year}-W{week_end.isocalendar().week:02d}"
     parent = root / "weekly"
     parent.mkdir(parents=True, exist_ok=True)
     target = parent / f"{label}_{week_start}_{week_end}"
@@ -115,6 +116,8 @@ def build_week(root: Path, week_start: date) -> tuple[Path, dict]:
                                  "公告数": len(source.get("notices", [])),
                                  "错误说明": "; ".join(source.get("errors", []))})
                 for notice in source.get("notices", []):
+                    if str(notice.get("folder", "")).split("/", 1)[0] in {"统计数据", "事故通报"}:
+                        continue
                     indexed[(source["source"], notice["url"])] = notice
             with listing.open(encoding="utf-8-sig", newline="") as handle:
                 reader = csv.DictReader(handle)

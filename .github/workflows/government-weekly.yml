@@ -1,13 +1,16 @@
 name: Government Policy Weekly Archive
 
 on:
+  push:
+    branches: [main]
+    paths: ['src/reporting_week.py']
   schedule:
-    # Monday 12:00 Asia/Shanghai, after Sunday's daily archive on Monday morning.
-    - cron: "0 4 * * 1"
+    # Saturday 20:30 Beijing time, after Friday's daily archive.
+    - cron: "30 12 * * 6"
   workflow_dispatch:
     inputs:
       week_start:
-        description: "Optional Monday of the week to summarize (YYYY-MM-DD)"
+        description: "Optional Saturday of the week to summarize (YYYY-MM-DD)"
         required: false
         type: string
 
@@ -36,7 +39,7 @@ jobs:
         run: |
           args=()
           if [ -n "$WEEK_START" ]; then args+=(--week-start "$WEEK_START"); fi
-          python tools/policy_week_table.py "${args[@]}"
+          python -m tools.policy_week_table "${args[@]}"
       - name: Validate weekly archive
         run: python -m unittest discover -s tests -p 'test_government_weekly.py'
       - name: Build weekly policy archive
