@@ -1,34 +1,39 @@
 # 新闻渠道自主审查报告
 
-- 审查日期：2026-12-05
+- 审查日期：2026-12-06
 - 整体状态：normal
-- 收集总量：156 篇
-- 正文可用：149 篇（96%）
-- 有产出渠道：24/78
+- 收集总量：126 篇
+- 正文可用：116 篇（92%）
+- 有产出渠道：19/78
 - 7 日总量中位数：226.00
 
 ## 渠道异常
 
 | 级别 | 渠道 | 今日 | 前次 | 7日中位数 | 连续为0 | 异常说明 |
 |---|---|---:|---:|---:|---:|---|
-| critical | Batteries News | 0 | - | 0.00 | 3 | 日更渠道当天没有收集到文章；已连续 3 天为 0 |
-| critical | Data Center Knowledge | 0 | 1 | 1.00 | 1 | 日更渠道从有产出降为 0 |
-| critical | MIT Technology Review | 0 | 3 | 3.00 | 1 | 日更渠道从有产出降为 0 |
-| critical | NE时代 | 0 | 11 | 8.00 | 1 | 日更渠道从有产出降为 0 |
-| critical | PES—Wind Press Releases | 0 | - | 0.00 | 2 | 日更渠道当天没有收集到文章；已连续 2 天为 0 |
+| critical | Batteries News | 0 | - | 0.00 | 4 | 日更渠道当天没有收集到文章；已连续 4 天为 0 |
+| critical | Data Center Knowledge | 0 | - | 1.00 | 2 | 日更渠道从有产出降为 0；已连续 2 天为 0 |
+| critical | IEEE Spectrum | 0 | 1 | 1.00 | 1 | 日更渠道从有产出降为 0 |
+| critical | MIT Technology Review | 0 | - | 3.00 | 2 | 日更渠道从有产出降为 0；已连续 2 天为 0 |
+| critical | NE时代 | 0 | - | 8.00 | 2 | 日更渠道从有产出降为 0；已连续 2 天为 0 |
+| critical | PES—Wind Press Releases | 0 | - | 0.00 | 3 | 日更渠道当天没有收集到文章；已连续 3 天为 0 |
 | critical | RecyclingInside—Recycling & Waste News | 0 | - | 0.00 | 8 | 日更渠道当天没有收集到文章；已连续 8 天为 0 |
 | critical | Supply Chain Digital | 0 | - | 0.00 | 8 | 日更渠道当天没有收集到文章；已连续 8 天为 0 |
-| critical | WindEurope—News | 0 | 1 | 0.00 | 1 | 日更渠道从有产出降为 0 |
-| critical | scitechdaily | 7 | 11 | 11.00 | 0 | 检测到 7 篇正文不完整或包含页面模板噪声；正文可用率仅 0% |
+| critical | WindEurope—News | 0 | - | 0.00 | 2 | 日更渠道当天没有收集到文章；已连续 2 天为 0 |
+| critical | pv magazine | 0 | 9 | 0.00 | 1 | 日更渠道从有产出降为 0 |
+| critical | scitechdaily | 9 | 7 | 11.00 | 0 | 检测到 9 篇正文不完整或包含页面模板噪声；正文可用率仅 0% |
 | critical | 中国核电信息网-国内 | 0 | - | 0.00 | 8 | 日更渠道当天没有收集到文章；已连续 8 天为 0 |
 | critical | 中国核电信息网-国际 | 0 | - | 0.00 | 8 | 日更渠道当天没有收集到文章；已连续 8 天为 0 |
-| critical | 中国能源产业发展网—发电 | 9 | 2 | 2.00 | 0 | 较 7 日中位数增至 4.50 倍 |
-| critical | 光伏测试网 | 0 | 1 | 0.00 | 1 | 日更渠道从有产出降为 0 |
+| critical | 中国能源产业发展网—电网 | 0 | 4 | 2.00 | 1 | 日更渠道从有产出降为 0 |
+| critical | 中国能源产业发展网—能源头条 | 0 | 9 | 9.00 | 1 | 日更渠道从有产出降为 0 |
+| critical | 光伏测试网 | 0 | - | 0.00 | 2 | 日更渠道当天没有收集到文章；已连续 2 天为 0 |
 | critical | 北极星储能网 | 0 | - | 0.00 | 8 | 日更渠道当天没有收集到文章；已连续 8 天为 0 |
-| critical | 国际能源网 | 0 | 1 | 1.00 | 1 | 日更渠道从有产出降为 0 |
-| warning | INSIDEEVs | 1 | 6 | 6.00 | 0 | 仅为 7 日中位数的 0.17 倍 |
-| warning | IT之家 | 20 | 16 | 10.00 | 0 | 较 7 日中位数增至 2.00 倍 |
-| warning | the information | 1 | 7 | 6.00 | 0 | 仅为 7 日中位数的 0.17 倍 |
+| critical | 国际能源网 | 0 | - | 1.00 | 2 | 日更渠道从有产出降为 0；已连续 2 天为 0 |
+| critical | 少数派 | 0 | 2 | 3.00 | 1 | 日更渠道从有产出降为 0 |
+| warning | INSIDEEVs | 1 | 1 | 6.00 | 0 | 仅为 7 日中位数的 0.17 倍 |
+| warning | interesting engineering | 1 | 13 | 20.00 | 0 | 仅为 7 日中位数的 0.05 倍 |
+| warning | 科学网新闻 | 17 | 7 | 0.00 | 0 | 检测到 1 篇正文不完整或包含页面模板噪声 |
+| warning | 量子位 | 2 | 10 | 10.00 | 0 | 仅为 7 日中位数的 0.20 倍 |
 
 ## 自反馈恢复队列
 
@@ -1187,6 +1192,15 @@
 | pending_confirmation | 2026-12-05 | 中国核电信息网-国际 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
 | pending_confirmation | 2026-12-05 | 北极星储能网 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
 | pending_confirmation | 2026-12-05 | 国际能源网 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
+| pending_confirmation | 2026-12-06 | RecyclingInside—Recycling & Waste News | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
+| pending_confirmation | 2026-12-06 | Supply Chain Digital | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
+| pending_confirmation | 2026-12-06 | scitechdaily | 检测到 9 篇正文不完整或混入页面模板/导航内容；类型：rss_excerpt_only，请检查正文选择器和内容质量规则 | - |
+| pending_confirmation | 2026-12-06 | 中国核电信息网-国内 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
+| pending_confirmation | 2026-12-06 | 中国核电信息网-国际 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
+| pending_confirmation | 2026-12-06 | 北极星储能网 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
+| pending_confirmation | 2026-12-06 | 国际能源网 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
+| pending_confirmation | 2026-12-06 | 少数派 | 已访问候选正文但目标日期仍为零，检查发布日期解析、正文解析及站点是否确实无更新 | - |
+| pending_confirmation | 2026-12-06 | 科学网新闻 | 检测到 1 篇正文不完整或混入页面模板/导航内容；类型：truncated_ending，请检查正文选择器和内容质量规则 | - |
 
 处理方式：修复渠道后运行 `python -m src.recovery confirm --source "渠道名" --note "修复说明"`；后续任务会自动补抓所有已确认的原日期缺口。
 
