@@ -142213,3 +142213,884 @@ src.http_client.RequiredFetchError: Required fetch failed: https://www.theinform
 2026-12-07 03:38:23,668 INFO Skipped sources: [('Battery Council International', '备注包含“需邮箱订阅”'), ('中粉固态电池', '备注包含“公众号”'), ('起点钠电', '备注包含“公众号”'), ('能源学人', '备注包含“公众号”'), ('钙钛矿工厂', '备注包含“公众号”'), ('钙钛矿学习xx平台', '备注包含“公众号”'), ('风电世界', '链接为空'), ('全球风电网', '备注包含“无法访问”'), ('新能源网', '备注包含“无法访问”'), ('ESPLAZA长时储能网', '备注包含“公众号”'), ('地热能在线', '备注包含“公众号”'), ('中国新能源网-新闻', '备注包含“无法访问”'), ('X-MOL', '备注包含“需账号登录”')]
 2026-12-07 03:38:23,668 INFO Failed sources: []
 2026-12-07 03:38:23,668 INFO Degraded sources: [('Supply Chain Digital', 'article fetch failures: Cloudflare access challenge (1)'), ('scitechdaily', '9 articles were not verified as full text (rss_excerpt_only)'), ('中国核电信息网-国内', 'article fetch failures: HTTP 404 (1)'), ('中国核电信息网-国际', 'article fetch failures: HTTP 404 (1)'), ('科学网新闻', '1 articles were not verified as full text (truncated_ending)'), ('国际能源网', 'no target-date articles were collected'), ('北极星储能网', 'no target-date articles were collected'), ('少数派', 'no target-date articles were collected'), ('RecyclingInside—Recycling & Waste News', 'article fetch failures: HTTP 403')]
+2026-12-08 07:26:51,732 INFO Starting daily news spider
+2026-12-08 07:26:51,733 INFO Source file: sources.xlsx
+2026-12-08 07:26:51,733 INFO Date filter: today, target date=2026-12-07
+2026-12-08 07:26:51,733 INFO Per-source limits: final=20, candidates=100
+2026-12-08 07:26:59,166 INFO Industry classification enabled: model=glm-5.2, taxonomy=industry-2026-10-30
+2026-12-08 07:26:59,166 INFO Processing source: electrive <https://www.electrive.com/category/battery-fuel-cell/>
+2026-12-08 07:26:59,166 INFO Using configured RSS for electrive: https://www.electrive.com/category/battery-fuel-cell/feed/
+2026-12-08 07:27:02,418 WARNING Fetch failed: https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/ (403 Client Error: Forbidden for url: https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/)
+2026-12-08 07:27:03,934 WARNING Fetch failed: https://www.electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt/ (403 Client Error: Forbidden for url: https://www.electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt/)
+2026-12-08 07:27:03,935 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable/ (Fri, 04 Dec 2026 15:30:00 +0000)
+2026-12-08 07:27:03,935 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/12/03/catl-and-saic-gm-wuling-form-battery-swap-partnership/ (Thu, 03 Dec 2026 14:30:00 +0000)
+2026-12-08 07:27:03,936 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/12/02/sk-on-reportedly-secures-additional-vw-battery-order/ (Wed, 02 Dec 2026 13:29:14 +0000)
+2026-12-08 07:27:03,936 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/12/02/factorial-secures-another-major-partner-for-solid-state-batteries/ (Wed, 02 Dec 2026 09:09:07 +0000)
+2026-12-08 07:27:03,936 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/12/01/unsw-develops-three-minute-test-for-retired-ev-batteries/ (Tue, 01 Dec 2026 15:00:00 +0000)
+2026-12-08 07:27:03,936 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/12/01/catl-consolidates-global-battery-testing-under-amperex-testanalysis-centre/ (Tue, 01 Dec 2026 14:02:58 +0000)
+2026-12-08 07:27:03,936 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/30/altilium-plots-uk-recycled-battery-materials-supply-deal-with-marubeni-and-posco/ (Mon, 30 Nov 2026 16:30:00 +0000)
+2026-12-08 07:27:03,937 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/ (Fri, 27 Nov 2026 14:30:00 +0000)
+2026-12-08 07:27:03,937 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/26/nissan-recognises-aviloos-battery-tests/ (Thu, 26 Nov 2026 16:00:00 +0000)
+2026-12-08 07:27:03,937 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/26/kaist-aims-to-extend-the-lifespan-of-anode-free-batteries/ (Thu, 26 Nov 2026 13:30:00 +0000)
+2026-12-08 07:27:03,937 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/25/new-graphite-could-enable-faster-charging/ (Wed, 25 Nov 2026 13:30:00 +0000)
+2026-12-08 07:27:03,937 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/25/tata-groups-british-battery-cell-factory-faces-delays/ (Wed, 25 Nov 2026 11:05:07 +0000)
+2026-12-08 07:27:03,938 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/25/iveco-bus-introduces-new-battery-generation/ (Wed, 25 Nov 2026 10:14:24 +0000)
+2026-12-08 07:27:03,938 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/24/new-battery-generation-from-forsee-power-zen-8-now-with-173-ah-lfp-cells/ (Tue, 24 Nov 2026 14:00:00 +0000)
+2026-12-08 07:27:03,938 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/24/fortum-tests-new-battery-recycling-process/ (Tue, 24 Nov 2026 13:00:00 +0000)
+2026-12-08 07:27:03,938 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/24/basf-supplies-catl-cam-shipments-from-schwarzheide-have-begun/ (Tue, 24 Nov 2026 12:30:00 +0000)
+2026-12-08 07:27:03,939 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/23/siemens-introduces-dc-contactor-for-megawatt-charging/ (Mon, 23 Nov 2026 18:00:00 +0000)
+2026-12-08 07:27:03,939 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/23/aachen-startup-cylib-acquires-basfs-battery-recycling-business/ (Mon, 23 Nov 2026 14:00:00 +0000)
+2026-12-08 07:27:03,939 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/20/onsemi-introduces-new-sic-platform-elitesic-m4/ (Fri, 20 Nov 2026 12:00:00 +0000)
+2026-12-08 07:27:03,939 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/20/ford-trucks-partners-with-circulor-for-battery-passport/ (Fri, 20 Nov 2026 11:30:00 +0000)
+2026-12-08 07:27:03,939 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/19/nova-moment-energy-launches-second-life-battery-storage-system/ (Thu, 19 Nov 2026 18:30:00 +0000)
+2026-12-08 07:27:03,940 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/19/envision-aesc-surpasses-production-volume-milestone-for-46120-battery-cells/ (Thu, 19 Nov 2026 16:00:00 +0000)
+2026-12-08 07:27:03,940 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/19/sila-secures-billion-dollar-offtake-agreement-with-panasonic/ (Thu, 19 Nov 2026 15:30:00 +0000)
+2026-12-08 07:27:03,940 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/19/posco-expands-lithium-business-with-major-order-from-catl/ (Thu, 19 Nov 2026 15:00:00 +0000)
+2026-12-08 07:27:03,940 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/19/ford-delivers-first-lfp-batteries-for-test-fitting-in-fathom-prototypes/ (Thu, 19 Nov 2026 13:30:56 +0000)
+2026-12-08 07:27:03,941 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/18/cylib-opens-door-for-investment-by-german-federal-agency-for-disruptive-innovation/ (Wed, 18 Nov 2026 17:30:00 +0000)
+2026-12-08 07:27:03,941 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/18/baic-sells-112-battery-swap-stations-shifts-focus-to-catl/ (Wed, 18 Nov 2026 14:30:00 +0000)
+2026-12-08 07:27:03,941 INFO Skip non-target-date RSS entry: https://www.electrive.com/2026/11/18/bmz-integrates-digital-battery-passports-into-series-prooduction/ (Wed, 18 Nov 2026 12:30:00 +0000)
+2026-12-08 07:27:05,102 WARNING Source degraded: electrive (2 articles were not verified as full text (rss_excerpt_only))
+2026-12-08 07:27:05,102 INFO Source complete: electrive, new articles=2, refreshed=0, usable=0, status=degraded
+2026-12-08 07:27:05,102 INFO Processing source: Batteries International <https://www.batteriesinternational.com/>
+2026-12-08 07:27:13,102 INFO RSS discovered for https://www.batteriesinternational.com/: https://www.batteriesinternational.com/feed (10 entries)
+2026-12-08 07:27:21,536 INFO Skip non-target-date RSS entry: https://www.batteriesinternational.com/news/yuasa-chief-forecasts-aftermarket-demand-boost-for-lead-acid/ (Sat, 05 Dec 2026 15:36:39 +0000)
+2026-12-08 07:27:21,536 INFO Skip non-target-date RSS entry: https://www.batteriesinternational.com/news/stryten-receives-ul-2580-certification-for-material-handling-battery/ (Sat, 05 Dec 2026 12:22:00 +0000)
+2026-12-08 07:27:21,537 INFO Skip non-target-date RSS entry: https://www.batteriesinternational.com/news/bess-simulator-start-up-re-twin-energy-plans-e4-5m-expansion/ (Fri, 04 Dec 2026 16:45:00 +0000)
+2026-12-08 07:27:21,537 INFO Skip non-target-date RSS entry: https://www.batteriesinternational.com/news/soteria-submits-confidential-draft-form-for-proposed-ipo/ (Fri, 04 Dec 2026 15:12:00 +0000)
+2026-12-08 07:27:21,537 INFO Skip non-target-date RSS entry: https://www.batteriesinternational.com/news/battery-firms-demand-mandatory-battery-pack-assembly-in-europe/ (Fri, 04 Dec 2026 10:12:00 +0000)
+2026-12-08 07:27:21,537 INFO Skip non-target-date RSS entry: https://www.batteriesinternational.com/news/factorial-expands-solid-state-auto-partnerships-with-solstice-battery-tech/ (Wed, 02 Dec 2026 18:54:00 +0000)
+2026-12-08 07:27:22,642 INFO Source complete: Batteries International, new articles=4, refreshed=0, usable=4, status=healthy
+2026-12-08 07:27:22,642 INFO Processing source: Volta Foundation <https://volta.foundation/battery-news>
+2026-12-08 07:27:25,353 WARNING TODO scraper needed for Volta Foundation: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 07:27:25,353 INFO Source complete: Volta Foundation, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:27:25,353 INFO Processing source: Batteries News <https://batteriesnews.com/>
+2026-12-08 07:27:26,991 INFO Source complete: Batteries News, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:27:26,992 INFO Processing source: Battery Tech Online <https://www.batterytechonline.com/>
+2026-12-08 07:27:28,546 WARNING Fetch failed: https://www.batterytechonline.com/ (403 Client Error: Forbidden for url: https://www.batterytechonline.com/)
+2026-12-08 07:27:30,057 WARNING Fetch failed: https://www.batterytechonline.com/feed (403 Client Error: Forbidden for url: https://www.batterytechonline.com/feed)
+2026-12-08 07:27:31,568 WARNING Fetch failed: https://www.batterytechonline.com/rss (403 Client Error: Forbidden for url: https://www.batterytechonline.com/rss)
+2026-12-08 07:27:33,077 WARNING Fetch failed: https://www.batterytechonline.com/atom.xml (403 Client Error: Forbidden for url: https://www.batterytechonline.com/atom.xml)
+2026-12-08 07:27:34,587 WARNING Fetch failed: https://www.batterytechonline.com/feed.xml (403 Client Error: Forbidden for url: https://www.batterytechonline.com/feed.xml)
+2026-12-08 07:27:36,096 WARNING Fetch failed: https://www.batterytechonline.com/rss.xml (403 Client Error: Forbidden for url: https://www.batterytechonline.com/rss.xml)
+2026-12-08 07:27:37,604 WARNING Fetch failed: https://www.batterytechonline.com/index.xml (403 Client Error: Forbidden for url: https://www.batterytechonline.com/index.xml)
+2026-12-08 07:27:37,605 INFO No RSS discovered for https://www.batterytechonline.com/
+2026-12-08 07:27:39,112 WARNING Fetch failed: https://www.batterytechonline.com/ (403 Client Error: Forbidden for url: https://www.batterytechonline.com/)
+2026-12-08 07:27:39,112 WARNING TODO scraper needed for Battery Tech Online: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 07:27:39,112 INFO Source complete: Battery Tech Online, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:27:39,112 INFO Processing source: Supply Chain Digital <https://supplychaindigital.com/news>
+2026-12-08 07:27:40,676 WARNING Cloudflare challenge for https://supplychaindigital.com/news; retrying in 2s (1/3)
+2026-12-08 07:27:42,703 WARNING Cloudflare challenge for https://supplychaindigital.com/news; retrying in 5s (2/3)
+2026-12-08 07:27:47,733 WARNING Cloudflare challenge response: https://supplychaindigital.com/news
+2026-12-08 07:27:49,272 WARNING Cloudflare challenge for https://supplychaindigital.com/feed; retrying in 2s (1/3)
+2026-12-08 07:27:51,289 WARNING Cloudflare challenge for https://supplychaindigital.com/feed; retrying in 5s (2/3)
+2026-12-08 07:27:56,320 WARNING Cloudflare challenge response: https://supplychaindigital.com/feed
+2026-12-08 07:27:57,848 WARNING Cloudflare challenge for https://supplychaindigital.com/rss; retrying in 2s (1/3)
+2026-12-08 07:27:59,891 WARNING Cloudflare challenge for https://supplychaindigital.com/rss; retrying in 5s (2/3)
+2026-12-08 07:28:04,919 WARNING Cloudflare challenge response: https://supplychaindigital.com/rss
+2026-12-08 07:28:06,449 WARNING Cloudflare challenge for https://supplychaindigital.com/atom.xml; retrying in 2s (1/3)
+2026-12-08 07:28:08,479 WARNING Cloudflare challenge for https://supplychaindigital.com/atom.xml; retrying in 5s (2/3)
+2026-12-08 07:28:13,517 WARNING Cloudflare challenge response: https://supplychaindigital.com/atom.xml
+2026-12-08 07:28:15,043 WARNING Cloudflare challenge for https://supplychaindigital.com/feed.xml; retrying in 2s (1/3)
+2026-12-08 07:28:17,075 WARNING Cloudflare challenge for https://supplychaindigital.com/feed.xml; retrying in 5s (2/3)
+2026-12-08 07:28:22,110 WARNING Cloudflare challenge response: https://supplychaindigital.com/feed.xml
+2026-12-08 07:28:23,628 WARNING Cloudflare challenge for https://supplychaindigital.com/rss.xml; retrying in 2s (1/3)
+2026-12-08 07:28:25,655 WARNING Cloudflare challenge for https://supplychaindigital.com/rss.xml; retrying in 5s (2/3)
+2026-12-08 07:28:30,682 WARNING Cloudflare challenge response: https://supplychaindigital.com/rss.xml
+2026-12-08 07:28:32,211 WARNING Cloudflare challenge for https://supplychaindigital.com/index.xml; retrying in 2s (1/3)
+2026-12-08 07:28:34,238 WARNING Cloudflare challenge for https://supplychaindigital.com/index.xml; retrying in 5s (2/3)
+2026-12-08 07:28:39,271 WARNING Cloudflare challenge response: https://supplychaindigital.com/index.xml
+2026-12-08 07:28:39,271 INFO No RSS discovered for https://supplychaindigital.com/news
+2026-12-08 07:28:40,799 WARNING Cloudflare challenge for https://supplychaindigital.com/news; retrying in 2s (1/3)
+2026-12-08 07:28:42,833 WARNING Cloudflare challenge for https://supplychaindigital.com/news; retrying in 5s (2/3)
+2026-12-08 07:28:47,861 WARNING Cloudflare challenge response: https://supplychaindigital.com/news
+2026-12-08 07:28:47,861 WARNING TODO scraper needed for Supply Chain Digital: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 07:28:47,861 WARNING Source degraded: Supply Chain Digital (article fetch failures: Cloudflare access challenge (1))
+2026-12-08 07:28:47,861 INFO Source complete: Supply Chain Digital, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:28:47,861 INFO Skip source: Battery Council International (备注包含“需邮箱订阅”)
+2026-12-08 07:28:47,861 INFO Processing source: Electrek <https://electrek.co/>
+2026-12-08 07:28:47,861 INFO Using configured RSS for Electrek: https://electrek.co/feed/
+2026-12-08 07:28:49,958 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/ (Tue, 08 Dec 2026 05:01:00 +0000)
+2026-12-08 07:28:49,958 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback/ (Mon, 07 Dec 2026 23:35:49 +0000)
+2026-12-08 07:28:49,958 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/bmw-ditching-ix-for-something-much-better/ (Mon, 07 Dec 2026 22:08:10 +0000)
+2026-12-08 07:28:49,959 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/ (Mon, 07 Dec 2026 20:34:45 +0000)
+2026-12-08 07:28:49,959 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/ (Mon, 07 Dec 2026 19:58:32 +0000)
+2026-12-08 07:28:49,959 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/ (Mon, 07 Dec 2026 19:00:00 +0000)
+2026-12-08 07:28:49,959 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/ (Mon, 07 Dec 2026 18:59:08 +0000)
+2026-12-08 07:28:49,959 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/ (Mon, 07 Dec 2026 17:47:43 +0000)
+2026-12-08 07:28:49,960 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/bad-day-for-big-oil-as-big-evs-save-fortescue-500000-gallons-of-diesel-per-day/ (Mon, 07 Dec 2026 16:21:28 +0000)
+2026-12-08 07:28:49,960 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/ (Mon, 07 Dec 2026 16:07:35 +0000)
+2026-12-08 07:28:58,186 INFO Skip non-target-date article: https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/ (2026-12-06)
+2026-12-08 07:28:59,833 INFO Skip non-target-date article: https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/ (2026-12-06)
+2026-12-08 07:29:01,479 INFO Skip non-target-date article: https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/ (2026-12-06)
+2026-12-08 07:29:01,480 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/ (Sun, 06 Dec 2026 14:56:06 +0000)
+2026-12-08 07:29:01,480 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/ (Sat, 05 Dec 2026 22:16:15 +0000)
+2026-12-08 07:29:01,480 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/ (Sat, 05 Dec 2026 21:02:41 +0000)
+2026-12-08 07:29:01,480 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/ (Sat, 05 Dec 2026 18:18:16 +0000)
+2026-12-08 07:29:01,481 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/ (Sat, 05 Dec 2026 15:14:36 +0000)
+2026-12-08 07:29:01,481 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/ (Sat, 05 Dec 2026 14:31:39 +0000)
+2026-12-08 07:29:01,481 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/ (Fri, 04 Dec 2026 23:34:18 +0000)
+2026-12-08 07:29:01,481 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/ (Fri, 04 Dec 2026 22:34:56 +0000)
+2026-12-08 07:29:01,481 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/ (Fri, 04 Dec 2026 20:49:17 +0000)
+2026-12-08 07:29:01,481 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/ (Fri, 04 Dec 2026 19:00:00 +0000)
+2026-12-08 07:29:01,482 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/ (Fri, 04 Dec 2026 18:28:02 +0000)
+2026-12-08 07:29:01,482 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/ (Fri, 04 Dec 2026 17:01:33 +0000)
+2026-12-08 07:29:01,482 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/ryvid-is-teasing-a-mysterious-new-low-cost-electric-motorcycle-called-the-remix/ (Fri, 04 Dec 2026 16:36:42 +0000)
+2026-12-08 07:29:01,482 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/ (Fri, 04 Dec 2026 15:31:25 +0000)
+2026-12-08 07:29:01,482 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/zero-recalls-its-cheapest-new-electric-motorcycles-over-unexpected-power-surge/ (Fri, 04 Dec 2026 15:13:38 +0000)
+2026-12-08 07:29:01,482 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/ (Fri, 04 Dec 2026 15:04:42 +0000)
+2026-12-08 07:29:01,483 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/04/nyc-just-voted-to-ban-its-fastest-street-legal-e-bikes/ (Fri, 04 Dec 2026 13:36:15 +0000)
+2026-12-08 07:29:01,483 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/ (Fri, 04 Dec 2026 00:41:14 +0000)
+2026-12-08 07:29:01,483 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/ (Thu, 03 Dec 2026 23:29:10 +0000)
+2026-12-08 07:29:01,483 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/ (Thu, 03 Dec 2026 22:33:21 +0000)
+2026-12-08 07:29:01,483 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/ (Thu, 03 Dec 2026 22:22:04 +0000)
+2026-12-08 07:29:01,483 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/ (Thu, 03 Dec 2026 21:59:06 +0000)
+2026-12-08 07:29:01,484 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/ (Thu, 03 Dec 2026 21:46:28 +0000)
+2026-12-08 07:29:01,484 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/ (Thu, 03 Dec 2026 21:34:23 +0000)
+2026-12-08 07:29:01,484 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/ (Thu, 03 Dec 2026 20:38:53 +0000)
+2026-12-08 07:29:01,484 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/volvo-cuts-cheapest-ex90-for-2027-pushing-prices-over-81000/ (Thu, 03 Dec 2026 19:45:40 +0000)
+2026-12-08 07:29:01,484 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/ (Thu, 03 Dec 2026 19:00:00 +0000)
+2026-12-08 07:29:01,484 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/ (Thu, 03 Dec 2026 18:31:39 +0000)
+2026-12-08 07:29:01,485 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/ (Thu, 03 Dec 2026 17:51:27 +0000)
+2026-12-08 07:29:01,485 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/ (Thu, 03 Dec 2026 17:32:36 +0000)
+2026-12-08 07:29:01,485 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/ (Thu, 03 Dec 2026 16:10:26 +0000)
+2026-12-08 07:29:01,485 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/ (Thu, 03 Dec 2026 15:44:00 +0000)
+2026-12-08 07:29:01,485 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/ (Thu, 03 Dec 2026 14:35:49 +0000)
+2026-12-08 07:29:01,485 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/ (Thu, 03 Dec 2026 14:25:45 +0000)
+2026-12-08 07:29:01,486 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/ (Thu, 03 Dec 2026 12:00:00 +0000)
+2026-12-08 07:29:01,486 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/ (Thu, 03 Dec 2026 09:44:56 +0000)
+2026-12-08 07:29:01,486 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/ (Wed, 02 Dec 2026 20:51:07 +0000)
+2026-12-08 07:29:01,486 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/ (Wed, 02 Dec 2026 20:11:09 +0000)
+2026-12-08 07:29:01,486 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/ (Wed, 02 Dec 2026 19:00:00 +0000)
+2026-12-08 07:29:01,487 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/ (Wed, 02 Dec 2026 18:48:38 +0000)
+2026-12-08 07:29:01,487 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/ (Wed, 02 Dec 2026 18:35:49 +0000)
+2026-12-08 07:29:01,487 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/ (Wed, 02 Dec 2026 17:15:35 +0000)
+2026-12-08 07:29:01,487 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/ (Wed, 02 Dec 2026 15:25:24 +0000)
+2026-12-08 07:29:01,487 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/ (Wed, 02 Dec 2026 14:59:13 +0000)
+2026-12-08 07:29:01,487 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/ (Wed, 02 Dec 2026 14:17:49 +0000)
+2026-12-08 07:29:01,488 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/ (Wed, 02 Dec 2026 07:00:00 +0000)
+2026-12-08 07:29:01,488 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/ (Wed, 02 Dec 2026 01:54:06 +0000)
+2026-12-08 07:29:01,488 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/ (Wed, 02 Dec 2026 00:30:19 +0000)
+2026-12-08 07:29:01,488 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/ (Tue, 01 Dec 2026 22:21:17 +0000)
+2026-12-08 07:29:01,488 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/ (Tue, 01 Dec 2026 20:38:45 +0000)
+2026-12-08 07:29:01,489 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/ecoflow-river-260-river-520-gen4-power-stations-greenworks-snow-shovel-blowers-more/ (Tue, 01 Dec 2026 19:00:00 +0000)
+2026-12-08 07:29:01,489 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/ (Tue, 01 Dec 2026 18:20:44 +0000)
+2026-12-08 07:29:01,489 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/kia-notches-seventh-straight-month-us-sales-growth-electrified-models/ (Tue, 01 Dec 2026 16:43:55 +0000)
+2026-12-08 07:29:01,489 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/ (Tue, 01 Dec 2026 15:09:40 +0000)
+2026-12-08 07:29:01,489 INFO Skip non-target-date RSS entry: https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/ (Tue, 01 Dec 2026 14:26:42 +0000)
+2026-12-08 07:29:01,490 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/ (Mon, 30 Nov 2026 22:20:26 +0000)
+2026-12-08 07:29:01,490 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/ (Mon, 30 Nov 2026 20:53:30 +0000)
+2026-12-08 07:29:01,490 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/ (Mon, 30 Nov 2026 20:04:41 +0000)
+2026-12-08 07:29:01,490 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more/ (Mon, 30 Nov 2026 19:00:00 +0000)
+2026-12-08 07:29:01,490 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla/ (Mon, 30 Nov 2026 18:38:33 +0000)
+2026-12-08 07:29:01,491 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/ (Mon, 30 Nov 2026 17:56:45 +0000)
+2026-12-08 07:29:01,491 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/ (Mon, 30 Nov 2026 17:33:32 +0000)
+2026-12-08 07:29:01,491 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/ego-16-inch-cordless-line-iq-powerload-string-trimmer-greenworks-worx-tools-more/ (Mon, 30 Nov 2026 16:17:26 +0000)
+2026-12-08 07:29:01,491 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4/ (Mon, 30 Nov 2026 15:52:26 +0000)
+2026-12-08 07:29:01,492 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/1000-miles-later-this-is-my-favorite-low-cost-fitness-focused-e-bike/ (Mon, 30 Nov 2026 15:18:15 +0000)
+2026-12-08 07:29:01,492 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/ (Mon, 30 Nov 2026 14:42:41 +0000)
+2026-12-08 07:29:01,492 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/30/802-kwh-battery-447-mile-range-and-20-more-on-order-scania-r45-rolls-on/ (Mon, 30 Nov 2026 12:38:58 +0000)
+2026-12-08 07:29:01,492 INFO Skip non-target-date RSS entry: https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/ (Mon, 30 Nov 2026 08:01:41 +0000)
+2026-12-08 07:29:01,492 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/ (Sun, 29 Nov 2026 22:04:12 +0000)
+2026-12-08 07:29:01,493 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/ (Sun, 29 Nov 2026 18:25:14 +0000)
+2026-12-08 07:29:01,493 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions/ (Sun, 29 Nov 2026 16:57:03 +0000)
+2026-12-08 07:29:01,493 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/ (Sun, 29 Nov 2026 15:28:49 +0000)
+2026-12-08 07:29:01,493 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/ (Sun, 29 Nov 2026 07:00:16 +0000)
+2026-12-08 07:29:01,493 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/ (Sat, 28 Nov 2026 15:41:29 +0000)
+2026-12-08 07:29:01,494 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/ (Sat, 28 Nov 2026 14:00:13 +0000)
+2026-12-08 07:29:01,494 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/ (Sat, 28 Nov 2026 13:40:00 +0000)
+2026-12-08 07:29:01,494 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/ (Sat, 28 Nov 2026 12:58:18 +0000)
+2026-12-08 07:29:01,494 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend/ (Sat, 28 Nov 2026 00:20:41 +0000)
+2026-12-08 07:29:01,494 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/27/podcast-tesla-fsd-v15-volvo-xc60-90-phevs-porsche-boxster-ev-and-more/ (Fri, 27 Nov 2026 20:58:02 +0000)
+2026-12-08 07:29:01,495 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/27/volvo-a40-electric-articulated-haul-trucks-get-to-work-in-the-uk/ (Fri, 27 Nov 2026 20:51:59 +0000)
+2026-12-08 07:29:01,495 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/27/vw-id-buzz-beach-ev-camper-goes-on-sale-starting-over-70000/ (Fri, 27 Nov 2026 20:28:58 +0000)
+2026-12-08 07:29:01,495 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/27/zoomlion-shows-off-sixty-electrified-ai-equipment-assets-at-bauma-2026/ (Fri, 27 Nov 2026 20:13:56 +0000)
+2026-12-08 07:29:01,495 INFO Skip non-target-date RSS entry: https://electrek.co/2026/11/27/worlds-largest-electric-bulk-cargo-shop-packs-massive-23-5-mwh-battery/ (Fri, 27 Nov 2026 19:22:01 +0000)
+2026-12-08 07:29:02,600 INFO Source complete: Electrek, new articles=4, refreshed=0, usable=4, status=healthy
+2026-12-08 07:29:02,600 INFO Skip source: 中粉固态电池 (备注包含“公众号”)
+2026-12-08 07:29:02,600 INFO Skip source: 起点钠电 (备注包含“公众号”)
+2026-12-08 07:29:02,600 INFO Skip source: 能源学人 (备注包含“公众号”)
+2026-12-08 07:29:02,600 INFO Skip source: 钙钛矿工厂 (备注包含“公众号”)
+2026-12-08 07:29:02,600 INFO Skip source: 钙钛矿学习xx平台 (备注包含“公众号”)
+2026-12-08 07:29:02,600 INFO Processing source: pv magazine <https://www.pv-magazine.com/>
+2026-12-08 07:29:06,237 INFO RSS discovered for https://www.pv-magazine.com/: https://www.pv-magazine.com/feed/ (10 entries)
+2026-12-08 07:29:07,907 INFO Skip non-target-date RSS entry: https://www.pv-magazine.com/2026/12/08/ja-launches-25-5-efficient-back-contact-solar-modules-in-europe/ (Tue, 08 Dec 2026 07:11:03 +0000)
+2026-12-08 07:29:07,907 INFO Skip non-target-date RSS entry: https://www.pv-magazine.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/ (Tue, 08 Dec 2026 07:00:26 +0000)
+2026-12-08 07:29:07,907 INFO Skip non-target-date RSS entry: https://www.pv-magazine.com/2026/12/08/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/ (Tue, 08 Dec 2026 07:00:00 +0000)
+2026-12-08 07:29:07,908 INFO Skip non-target-date RSS entry: https://www.pv-magazine.com/2026/12/08/uk-developer-reaches-financial-close-on-593-mw-solar-plus-storage-project-in-eastern-england/ (Tue, 08 Dec 2026 06:30:00 +0000)
+2026-12-08 07:29:07,908 INFO Skip non-target-date RSS entry: https://www.pv-magazine.com/2026/12/08/japanese-firms-plan-to-turn-old-solar-panels-into-building-glass/ (Tue, 08 Dec 2026 06:00:00 +0000)
+2026-12-08 07:29:07,908 INFO Skip non-target-date RSS entry: https://www.pv-magazine.com/2026/12/08/bess-scaling-up-and-praising-continuity/ (Tue, 08 Dec 2026 05:00:00 +0000)
+2026-12-08 07:29:07,908 INFO Skip non-target-date RSS entry: https://www.pv-magazine.com/2026/12/07/inverters-stepping-up-to-solid-state/ (Mon, 07 Dec 2026 17:00:00 +0000)
+2026-12-08 07:29:14,611 INFO Source complete: pv magazine, new articles=3, refreshed=0, usable=3, status=healthy
+2026-12-08 07:29:14,611 INFO Processing source: interesting engineering <https://interestingengineering.com/news>
+2026-12-08 07:31:14,118 INFO Source complete: interesting engineering, new articles=10, refreshed=0, usable=10, status=healthy
+2026-12-08 07:31:14,118 INFO Processing source: scitechdaily <https://scitechdaily.com/>
+2026-12-08 07:31:14,119 INFO Using configured RSS for scitechdaily: https://scitechdaily.com/feed/
+2026-12-08 07:31:16,675 INFO Skip non-target-date RSS entry: https://scitechdaily.com/ancient-dna-from-an-extinct-bird-unlocks-a-20-million-year-old-evolutionary-mystery/ (Tue, 08 Dec 2026 01:40:36 +0000)
+2026-12-08 07:31:16,675 INFO Skip non-target-date RSS entry: https://scitechdaily.com/scientists-discover-a-mysterious-new-amphibian-in-brazil/ (Tue, 08 Dec 2026 00:29:39 +0000)
+2026-12-08 07:31:16,675 INFO Skip non-target-date RSS entry: https://scitechdaily.com/unexpected-fish-are-appearing-in-the-arctic-and-scientists-are-worried-about-narwhals/ (Mon, 07 Dec 2026 23:18:38 +0000)
+2026-12-08 07:31:16,676 INFO Skip non-target-date RSS entry: https://scitechdaily.com/nicotine-may-rewire-the-developing-brain-in-unexpected-ways/ (Mon, 07 Dec 2026 20:40:59 +0000)
+2026-12-08 07:31:16,676 INFO Skip non-target-date RSS entry: https://scitechdaily.com/the-parts-of-fruits-and-vegetables-you-throw-away-could-improve-your-health-and-help-save-the-planet/ (Mon, 07 Dec 2026 20:05:33 +0000)
+2026-12-08 07:31:16,676 INFO Skip non-target-date RSS entry: https://scitechdaily.com/just-four-days-of-high-fat-eating-can-send-the-immune-system-into-overdrive/ (Mon, 07 Dec 2026 19:30:10 +0000)
+2026-12-08 07:31:16,676 INFO Skip non-target-date RSS entry: https://scitechdaily.com/what-really-made-alexander-the-great-so-great-mathematicians-offer-a-new-clue-to-a-2300-year-old-military-mystery/ (Mon, 07 Dec 2026 16:22:31 +0000)
+2026-12-08 07:31:18,197 WARNING Cloudflare challenge for https://scitechdaily.com/why-the-worlds-best-coffee-may-not-taste-as-good-in-the-future/; retrying in 2s (1/3)
+2026-12-08 07:31:20,218 WARNING Cloudflare challenge for https://scitechdaily.com/why-the-worlds-best-coffee-may-not-taste-as-good-in-the-future/; retrying in 5s (2/3)
+2026-12-08 07:31:25,245 WARNING Cloudflare challenge response: https://scitechdaily.com/why-the-worlds-best-coffee-may-not-taste-as-good-in-the-future/
+2026-12-08 07:31:26,780 WARNING Cloudflare challenge for https://scitechdaily.com/the-real-mummys-curse-scientists-warn-that-ancient-human-remains-could-pose-serious-health-risks/; retrying in 2s (1/3)
+2026-12-08 07:31:28,800 WARNING Cloudflare challenge for https://scitechdaily.com/the-real-mummys-curse-scientists-warn-that-ancient-human-remains-could-pose-serious-health-risks/; retrying in 5s (2/3)
+2026-12-08 07:31:33,835 WARNING Cloudflare challenge response: https://scitechdaily.com/the-real-mummys-curse-scientists-warn-that-ancient-human-remains-could-pose-serious-health-risks/
+2026-12-08 07:31:35,366 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-discover-a-brain-memory-protein-that-boosts-immunity-against-cancer/; retrying in 2s (1/3)
+2026-12-08 07:31:37,392 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-discover-a-brain-memory-protein-that-boosts-immunity-against-cancer/; retrying in 5s (2/3)
+2026-12-08 07:31:42,417 WARNING Cloudflare challenge response: https://scitechdaily.com/scientists-discover-a-brain-memory-protein-that-boosts-immunity-against-cancer/
+2026-12-08 07:31:43,949 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-explore-a-potential-new-way-to-treat-parkinsons-without-brain-surgery/; retrying in 2s (1/3)
+2026-12-08 07:31:45,967 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-explore-a-potential-new-way-to-treat-parkinsons-without-brain-surgery/; retrying in 5s (2/3)
+2026-12-08 07:31:50,997 WARNING Cloudflare challenge response: https://scitechdaily.com/scientists-explore-a-potential-new-way-to-treat-parkinsons-without-brain-surgery/
+2026-12-08 07:31:52,552 WARNING Cloudflare challenge for https://scitechdaily.com/common-vitamin-offers-new-hope-against-a-deadly-genetic-disorder/; retrying in 2s (1/3)
+2026-12-08 07:31:54,570 WARNING Cloudflare challenge for https://scitechdaily.com/common-vitamin-offers-new-hope-against-a-deadly-genetic-disorder/; retrying in 5s (2/3)
+2026-12-08 07:31:59,593 WARNING Cloudflare challenge response: https://scitechdaily.com/common-vitamin-offers-new-hope-against-a-deadly-genetic-disorder/
+2026-12-08 07:32:01,138 WARNING Cloudflare challenge for https://scitechdaily.com/cern-detects-strange-particle-collisions-that-could-help-explain-why-we-exist/; retrying in 2s (1/3)
+2026-12-08 07:32:03,157 WARNING Cloudflare challenge for https://scitechdaily.com/cern-detects-strange-particle-collisions-that-could-help-explain-why-we-exist/; retrying in 5s (2/3)
+2026-12-08 07:32:08,180 WARNING Cloudflare challenge response: https://scitechdaily.com/cern-detects-strange-particle-collisions-that-could-help-explain-why-we-exist/
+2026-12-08 07:32:09,705 WARNING Cloudflare challenge for https://scitechdaily.com/south-pole-telescope-reveals-the-clearest-map-yet-of-the-universes-hidden-mass/; retrying in 2s (1/3)
+2026-12-08 07:32:11,725 WARNING Cloudflare challenge for https://scitechdaily.com/south-pole-telescope-reveals-the-clearest-map-yet-of-the-universes-hidden-mass/; retrying in 5s (2/3)
+2026-12-08 07:32:16,743 WARNING Cloudflare challenge response: https://scitechdaily.com/south-pole-telescope-reveals-the-clearest-map-yet-of-the-universes-hidden-mass/
+2026-12-08 07:32:18,262 WARNING Cloudflare challenge for https://scitechdaily.com/tiny-optical-device-reveals-the-hidden-world-inside-cells/; retrying in 2s (1/3)
+2026-12-08 07:32:20,285 WARNING Cloudflare challenge for https://scitechdaily.com/tiny-optical-device-reveals-the-hidden-world-inside-cells/; retrying in 5s (2/3)
+2026-12-08 07:32:25,302 WARNING Cloudflare challenge response: https://scitechdaily.com/tiny-optical-device-reveals-the-hidden-world-inside-cells/
+2026-12-08 07:32:26,823 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-have-created-an-exceptionally-detailed-3d-map-of-one-of-the-human-brains-least-understood-regions/; retrying in 2s (1/3)
+2026-12-08 07:32:28,855 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-have-created-an-exceptionally-detailed-3d-map-of-one-of-the-human-brains-least-understood-regions/; retrying in 5s (2/3)
+2026-12-08 07:32:33,908 WARNING Cloudflare challenge response: https://scitechdaily.com/scientists-have-created-an-exceptionally-detailed-3d-map-of-one-of-the-human-brains-least-understood-regions/
+2026-12-08 07:32:35,429 WARNING Cloudflare challenge for https://scitechdaily.com/one-of-earths-toughest-animals-could-survive-on-mars-for-more-than-1000-years/; retrying in 2s (1/3)
+2026-12-08 07:32:37,457 WARNING Cloudflare challenge for https://scitechdaily.com/one-of-earths-toughest-animals-could-survive-on-mars-for-more-than-1000-years/; retrying in 5s (2/3)
+2026-12-08 07:32:42,476 WARNING Cloudflare challenge response: https://scitechdaily.com/one-of-earths-toughest-animals-could-survive-on-mars-for-more-than-1000-years/
+2026-12-08 07:32:44,010 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-capture-a-remarkable-new-view-inside-the-human-kidney/; retrying in 2s (1/3)
+2026-12-08 07:32:46,028 WARNING Cloudflare challenge for https://scitechdaily.com/scientists-capture-a-remarkable-new-view-inside-the-human-kidney/; retrying in 5s (2/3)
+2026-12-08 07:32:51,051 WARNING Cloudflare challenge response: https://scitechdaily.com/scientists-capture-a-remarkable-new-view-inside-the-human-kidney/
+2026-12-08 07:32:52,578 WARNING Cloudflare challenge for https://scitechdaily.com/common-cancer-drug-linked-to-a-rare-and-unexpected-skin-reaction/; retrying in 2s (1/3)
+2026-12-08 07:32:54,599 WARNING Cloudflare challenge for https://scitechdaily.com/common-cancer-drug-linked-to-a-rare-and-unexpected-skin-reaction/; retrying in 5s (2/3)
+2026-12-08 07:32:59,617 WARNING Cloudflare challenge response: https://scitechdaily.com/common-cancer-drug-linked-to-a-rare-and-unexpected-skin-reaction/
+2026-12-08 07:32:59,618 INFO Skip non-target-date RSS entry: https://scitechdaily.com/fish-chicken-or-beef-eating-this-type-of-meat-is-linked-to-a-17-lower-risk-of-depression/ (Sun, 06 Dec 2026 15:46:44 +0000)
+2026-12-08 07:32:59,618 INFO Skip non-target-date RSS entry: https://scitechdaily.com/james-webb-telescope-uncovers-a-stars-dramatic-transformation-just-before-it-exploded/ (Sun, 06 Dec 2026 12:33:17 +0000)
+2026-12-08 07:32:59,618 INFO Skip non-target-date RSS entry: https://scitechdaily.com/record-breaking-black-hole-discovery-challenges-our-understanding-of-the-early-universe/ (Sun, 06 Dec 2026 11:22:35 +0000)
+2026-12-08 07:32:59,619 INFO Skip non-target-date RSS entry: https://scitechdaily.com/ai-uncovers-a-hidden-world-of-forgotten-2d-materials/ (Sun, 06 Dec 2026 02:54:51 +0000)
+2026-12-08 07:32:59,619 INFO Skip non-target-date RSS entry: https://scitechdaily.com/scientists-rebuild-the-lighthouse-of-alexandria-revealing-its-astonishing-ancient-engineering/ (Sun, 06 Dec 2026 01:43:10 +0000)
+2026-12-08 07:33:00,737 WARNING Source degraded: scitechdaily (12 articles were not verified as full text (rss_excerpt_only))
+2026-12-08 07:33:00,737 INFO Source complete: scitechdaily, new articles=12, refreshed=0, usable=0, status=degraded
+2026-12-08 07:33:00,737 INFO Processing source: perovskite-info <https://www.perovskite-info.com/perovskite-solar>
+2026-12-08 07:33:00,737 INFO Using configured RSS for perovskite-info: https://www.perovskite-info.com/rss.xml
+2026-12-08 07:33:02,711 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/spiro-type-molecule-stitches-device-interfaces-push-green-perovskite-led-310 (Tue, 08 Dec 2026 06:00:00 +0200)
+2026-12-08 07:33:04,575 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/tin-protecting-additive-pushes-all-perovskite-tandem-solar-cells-311-efficiency (Sun, 06 Dec 2026 06:00:00 +0200)
+2026-12-08 07:33:04,575 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/nitto-kogyo-and-em-solutions-begin-testing-perovskite-solar-cells-high-voltage (Sat, 05 Dec 2026 10:00:00 +0200)
+2026-12-08 07:33:04,575 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/rigid-molecular-layer-brings-flexible-perovskitecigs-tandem-solar-cells-2821 (Sat, 05 Dec 2026 06:00:00 +0200)
+2026-12-08 07:33:04,576 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/chocolate-chip-cookie-perovskite-design-improves-self-powered-light-sensor (Fri, 04 Dec 2026 10:00:00 +0200)
+2026-12-08 07:33:04,576 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/review-outlines-how-build-perovskite-x-ray-detectors-directly-readout-chips (Fri, 04 Dec 2026 06:00:00 +0200)
+2026-12-08 07:33:04,576 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/sofab-inks-scales-tinfab-production-serve-100-mw-class-perovskite-lines (Thu, 03 Dec 2026 20:17:55 +0200)
+2026-12-08 07:33:04,576 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/active-surfaces-raises-8-million-produce-ultralight-solar-modules-roofs-and (Thu, 03 Dec 2026 14:00:00 +0200)
+2026-12-08 07:33:04,576 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/boe-details-certifications-outdoor-testing-and-product-plans-glass-based (Thu, 03 Dec 2026 10:00:00 +0200)
+2026-12-08 07:33:04,577 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/photon-splitting-layer-enables-perovskite-solar-cells-harvest-more-charge-blue (Thu, 03 Dec 2026 06:00:00 +0200)
+2026-12-08 07:33:04,577 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/power-roll-and-partners-report-125-efficiency-fully-roll-roll-perovskite (Wed, 02 Dec 2026 13:33:03 +0200)
+2026-12-08 07:33:04,577 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/princeton-university-lead-75-million-us-military-funded-project-halide (Wed, 02 Dec 2026 10:00:00 +0200)
+2026-12-08 07:33:04,577 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/rmit-team-uses-graphene-top-electrode-cut-perovskite-x-ray-detector-dark (Wed, 02 Dec 2026 06:00:00 +0200)
+2026-12-08 07:33:04,578 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/jr-east-plans-528-kw-film-perovskite-array-shinagawa-station-platform-roof (Tue, 01 Dec 2026 10:00:00 +0200)
+2026-12-08 07:33:04,578 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/sekisui-solar-film-and-tepco-group-sign-pact-roll-out-film-perovskite-solar (Tue, 01 Dec 2026 09:01:00 +0200)
+2026-12-08 07:33:04,578 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/simulations-point-bromide-rich-perovskites-satellite-perovskite-silicon-tandem (Tue, 01 Dec 2026 06:00:00 +0200)
+2026-12-08 07:33:04,578 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/co-assembled-monolayer-phosphine-oxide-lifts-inverted-perovskite-cells-2698 (Mon, 30 Nov 2026 06:00:00 +0200)
+2026-12-08 07:33:04,578 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/ipvf-inaugurates-new-pilot-line-four-terminal-perovskite-silicon-tandem-modules (Sun, 29 Nov 2026 08:40:02 +0200)
+2026-12-08 07:33:04,579 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/trans-interface-nano-links-give-27-efficient-perovskite-cells-reproducible-1400 (Sun, 29 Nov 2026 06:00:00 +0200)
+2026-12-08 07:33:04,579 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/utmolight-and-unsw-report-fraunhofer-certified-196-efficiency-281-square-meter (Sat, 28 Nov 2026 08:47:22 +0200)
+2026-12-08 07:33:04,579 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/molecular-locking-lithium-ions-yields-stable-2673-efficient-perovskite-solar (Sat, 28 Nov 2026 08:36:14 +0200)
+2026-12-08 07:33:04,579 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/perovskite-connect-2026-numbers-who-came-and-why-you-should-join-us-2027 (Wed, 25 Nov 2026 09:00:00 +0200)
+2026-12-08 07:33:04,579 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/nanodiamond-reinforcement-stabilizes-soft-perovskite-lattice-enabling-cells (Wed, 25 Nov 2026 06:00:00 +0200)
+2026-12-08 07:33:04,580 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/verde-technologies-test-perovskite-solar-cells-outside-iss-part-nasas-misse (Tue, 24 Nov 2026 13:54:23 +0200)
+2026-12-08 07:33:04,580 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/kansai-electric-panasonic-and-kansai-university-trial-glass-type-perovskite (Tue, 24 Nov 2026 13:46:17 +0200)
+2026-12-08 07:33:04,580 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/molecular-adhesion-layer-lets-large-perovskite-modules-run-105-days-outdoors (Tue, 24 Nov 2026 06:00:00 +0200)
+2026-12-08 07:33:04,580 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/review-maps-what-perovskite-solar-cells-need-they-can-power-city-facades-scale (Mon, 23 Nov 2026 13:30:31 +0200)
+2026-12-08 07:33:04,581 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/chelating-molecule-interface-lifts-perovskite-cell-efficiency-2368-2656 (Mon, 23 Nov 2026 06:00:00 +0200)
+2026-12-08 07:33:04,581 INFO Skip non-target-date RSS entry: https://www.perovskite-info.com/flexell-space-and-alatyr-sign-mou-assess-perovskite-and-cigs-solar-cells (Sun, 22 Nov 2026 10:00:00 +0200)
+2026-12-08 07:33:05,710 INFO Source complete: perovskite-info, new articles=1, refreshed=0, usable=1, status=healthy
+2026-12-08 07:33:05,710 INFO Processing source: 索比光伏 <https://news.solarbe.com/yaowen>
+2026-12-08 07:33:08,224 INFO Source complete: 索比光伏, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:33:08,224 INFO Skip source: 风电世界 (链接为空)
+2026-12-08 07:33:08,224 INFO Processing source: 4C Offshore <https://www.tgs4c.com/news/>
+2026-12-08 07:33:13,088 WARNING Fetch failed: https://www.tgs4c.com/feed (404 Client Error: Not Found for url: https://www.tgs4c.com/feed)
+2026-12-08 07:33:14,802 WARNING Fetch failed: https://www.tgs4c.com/rss (403 Client Error: Forbidden for url: https://www.tgs4c.com/rss/)
+2026-12-08 07:33:16,431 WARNING Fetch failed: https://www.tgs4c.com/atom.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/atom.xml)
+2026-12-08 07:33:18,049 WARNING Fetch failed: https://www.tgs4c.com/feed.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/feed.xml)
+2026-12-08 07:33:19,656 WARNING Fetch failed: https://www.tgs4c.com/rss.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/rss.xml)
+2026-12-08 07:33:21,258 WARNING Fetch failed: https://www.tgs4c.com/index.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/index.xml)
+2026-12-08 07:33:22,867 WARNING Fetch failed: https://www.tgs4c.com/news/feed (404 Client Error: Not Found for url: https://www.tgs4c.com/news/feed)
+2026-12-08 07:33:24,466 WARNING Fetch failed: https://www.tgs4c.com/news/rss (404 Client Error: Not Found for url: https://www.tgs4c.com/news/rss)
+2026-12-08 07:33:26,066 WARNING Fetch failed: https://www.tgs4c.com/news/atom.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/news/atom.xml)
+2026-12-08 07:33:27,664 WARNING Fetch failed: https://www.tgs4c.com/news/feed.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/news/feed.xml)
+2026-12-08 07:33:29,263 WARNING Fetch failed: https://www.tgs4c.com/news/rss.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/news/rss.xml)
+2026-12-08 07:33:30,863 WARNING Fetch failed: https://www.tgs4c.com/news/index.xml (404 Client Error: Not Found for url: https://www.tgs4c.com/news/index.xml)
+2026-12-08 07:33:30,863 INFO No RSS discovered for https://www.tgs4c.com/news/
+2026-12-08 07:34:12,708 INFO Source complete: 4C Offshore, new articles=6, refreshed=0, usable=6, status=healthy
+2026-12-08 07:34:12,708 INFO Skip source: 全球风电网 (备注包含“无法访问”)
+2026-12-08 07:34:12,708 INFO Skip source: 新能源网 (备注包含“无法访问”)
+2026-12-08 07:34:12,708 INFO Processing source: the information <https://www.theinformation.com/>
+2026-12-08 07:34:12,708 INFO Using authenticated subscriber RSS for the information
+2026-12-08 07:34:12,737 WARNING robots.txt unavailable for https://www.theinformation.com: HTTP 403
+2026-12-08 07:34:14,861 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/the-briefing/spacex-tesla-challenges-overvalued-company-math (2026-12-08T01:01:17Z)
+2026-12-08 07:34:14,861 INFO Skip non-target-date RSS entry: https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents (2026-12-07T17:01:00Z)
+2026-12-08 07:34:16,371 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/ai-agenda/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research; retrying in 2s (1/3)
+2026-12-08 07:34:18,391 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/ai-agenda/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research; retrying in 5s (2/3)
+2026-12-08 07:34:23,407 WARNING Cloudflare challenge response: https://www.theinformation.com/newsletters/ai-agenda/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research
+2026-12-08 07:34:24,928 WARNING Cloudflare challenge for https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals; retrying in 2s (1/3)
+2026-12-08 07:34:26,945 WARNING Cloudflare challenge for https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals; retrying in 5s (2/3)
+2026-12-08 07:34:31,965 WARNING Cloudflare challenge response: https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals
+2026-12-08 07:34:33,486 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/ai-infrastructure/permitting-reform-helps-ai-buildout-tech-playing-villain; retrying in 2s (1/3)
+2026-12-08 07:34:35,504 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/ai-infrastructure/permitting-reform-helps-ai-buildout-tech-playing-villain; retrying in 5s (2/3)
+2026-12-08 07:34:40,520 WARNING Cloudflare challenge response: https://www.theinformation.com/newsletters/ai-infrastructure/permitting-reform-helps-ai-buildout-tech-playing-villain
+2026-12-08 07:34:42,040 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/the-briefing/nvidias-worsening-weakness; retrying in 2s (1/3)
+2026-12-08 07:34:44,058 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/the-briefing/nvidias-worsening-weakness; retrying in 5s (2/3)
+2026-12-08 07:34:49,079 WARNING Cloudflare challenge response: https://www.theinformation.com/newsletters/the-briefing/nvidias-worsening-weakness
+2026-12-08 07:34:50,598 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/the-electric/gm-failed-persuade-investors-tech-company-fix; retrying in 2s (1/3)
+2026-12-08 07:34:52,614 WARNING Cloudflare challenge for https://www.theinformation.com/newsletters/the-electric/gm-failed-persuade-investors-tech-company-fix; retrying in 5s (2/3)
+2026-12-08 07:34:57,629 WARNING Cloudflare challenge response: https://www.theinformation.com/newsletters/the-electric/gm-failed-persuade-investors-tech-company-fix
+2026-12-08 07:34:59,147 WARNING Cloudflare challenge for https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai; retrying in 2s (1/3)
+2026-12-08 07:35:01,167 WARNING Cloudflare challenge for https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai; retrying in 5s (2/3)
+2026-12-08 07:35:06,184 WARNING Cloudflare challenge response: https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai
+2026-12-08 07:35:07,702 WARNING Cloudflare challenge for https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree; retrying in 2s (1/3)
+2026-12-08 07:35:09,725 WARNING Cloudflare challenge for https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree; retrying in 5s (2/3)
+2026-12-08 07:35:14,745 WARNING Cloudflare challenge response: https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree
+2026-12-08 07:35:14,746 INFO Skip non-target-date RSS entry: https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls (2026-12-05T20:13:34Z)
+2026-12-08 07:35:14,747 INFO Skip non-target-date RSS entry: https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm (2026-12-05T18:08:01Z)
+2026-12-08 07:35:14,747 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/the-weekend/buffett-anti-jensen (2026-12-05T16:01:33Z)
+2026-12-08 07:35:14,747 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/ai-agenda/amazon-chases-googles-tpu-momentum-fast-inference-chip (2026-12-04T16:00:54Z)
+2026-12-08 07:35:14,747 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/the-information-finance/data-center-bond-drought-puts-bridge-loans-focus (2026-12-04T15:00:56Z)
+2026-12-08 07:35:14,747 INFO Skip non-target-date RSS entry: https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo (2026-12-04T13:00:49Z)
+2026-12-08 07:35:14,747 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/the-briefing/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories (2026-12-04T00:02:39Z)
+2026-12-08 07:35:14,748 INFO Skip non-target-date RSS entry: https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt (2026-12-03T22:47:09Z)
+2026-12-08 07:35:14,748 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/dealmaker/joshua-browder-raises-100-million-fund-court-first-time-founders (2026-12-03T21:42:40Z)
+2026-12-08 07:35:14,748 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/applied-ai/snowflake-winning-ai-trade-salesforce (2026-12-03T19:54:11Z)
+2026-12-08 07:35:14,748 INFO Skip non-target-date RSS entry: https://www.theinformation.com/newsletters/ai-agenda/ai-developers-renting-servers-need (2026-12-03T18:45:00Z)
+2026-12-08 07:35:15,872 INFO Source complete: the information, new articles=7, refreshed=0, usable=7, status=healthy
+2026-12-08 07:35:15,872 INFO Processing source: MIT Technology Review <https://www.technologyreview.com/>
+2026-12-08 07:35:19,042 INFO RSS discovered for https://www.technologyreview.com/: https://www.technologyreview.com/feed (10 entries)
+2026-12-08 07:35:20,611 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/ (Mon, 07 Dec 2026 18:28:21 +0000)
+2026-12-08 07:35:24,036 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/ (Fri, 04 Dec 2026 13:10:00 +0000)
+2026-12-08 07:35:24,036 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/ (Fri, 04 Dec 2026 10:00:00 +0000)
+2026-12-08 07:35:24,036 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/ (Fri, 04 Dec 2026 10:00:00 +0000)
+2026-12-08 07:35:24,037 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/ (Thu, 03 Dec 2026 14:00:00 +0000)
+2026-12-08 07:35:24,037 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/ (Thu, 03 Dec 2026 14:00:00 +0000)
+2026-12-08 07:35:24,037 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/ (Thu, 03 Dec 2026 13:10:00 +0000)
+2026-12-08 07:35:24,037 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/ (Wed, 02 Dec 2026 17:01:00 +0000)
+2026-12-08 07:35:25,148 INFO Source complete: MIT Technology Review, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 07:35:25,148 INFO Skip source: ESPLAZA长时储能网 (备注包含“公众号”)
+2026-12-08 07:35:25,148 INFO Skip source: 地热能在线 (备注包含“公众号”)
+2026-12-08 07:35:25,148 INFO Processing source: Informationsdienst Wissenschaft-idw <https://nachrichten.idw-online.de/groups/technologie>
+2026-12-08 07:36:57,012 INFO Source complete: Informationsdienst Wissenschaft-idw, new articles=1, refreshed=0, usable=1, status=healthy
+2026-12-08 07:36:57,012 INFO Processing source: ESS News <https://www.ess-news.com/category/projects-applications/>
+2026-12-08 07:36:57,012 INFO Using configured RSS for ESS News: https://www.ess-news.com/category/projects-applications/feed/
+2026-12-08 07:37:02,807 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/ (Fri, 04 Dec 2026 14:14:09 +0000)
+2026-12-08 07:37:02,808 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/04/fraunhofer-says-2-gw-of-batteries-could-curb-german-power-price-spikes/ (Fri, 04 Dec 2026 11:45:00 +0000)
+2026-12-08 07:37:02,808 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/ (Fri, 04 Dec 2026 10:15:00 +0000)
+2026-12-08 07:37:02,808 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/04/anchor-energy-purchases-308-mwh-finnish-bess-as-a-ready-to-build-use-catl-as-oem/ (Fri, 04 Dec 2026 09:15:00 +0000)
+2026-12-08 07:37:02,808 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/04/fluence-scoops-two-wins-in-the-pv-magazine-awards-fox-ess-takes-publishers-pick/ (Fri, 04 Dec 2026 08:30:00 +0000)
+2026-12-08 07:37:02,808 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/04/acens-200-mw-battery-hits-full-operation-in-australia/ (Fri, 04 Dec 2026 07:45:00 +0000)
+2026-12-08 07:37:02,809 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/03/enphase-vistra-launch-texas-home-battery-vpp-with-bill-credits/ (Thu, 03 Dec 2026 15:00:00 +0000)
+2026-12-08 07:37:02,809 INFO Skip non-target-date RSS entry: https://www.ess-news.com/2026/12/03/kyon-energy-plans-146-5-mw-battery-in-germany-by-end-2027/ (Thu, 03 Dec 2026 13:00:00 +0000)
+2026-12-08 07:37:03,943 INFO Source complete: ESS News, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 07:37:03,943 INFO Processing source: Batteries International News <https://www.batteriesinternational.com/news-test/news/>
+2026-12-08 07:37:03,943 INFO Using configured RSS for Batteries International News: https://www.batteriesinternational.com/news-test/news/feed/
+2026-12-08 07:37:05,933 WARNING RSS unavailable or empty for Batteries International News; falling back to listing scraper
+2026-12-08 07:37:31,171 INFO Source complete: Batteries International News, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:37:31,171 INFO Processing source: pv magazine C&I PV <https://www.pv-magazine.com/latest-news/>
+2026-12-08 07:38:52,787 WARNING Source degraded: pv magazine C&I PV (2 articles were not verified as full text (truncated_ending))
+2026-12-08 07:38:52,787 INFO Source complete: pv magazine C&I PV, new articles=16, refreshed=0, usable=14, status=degraded
+2026-12-08 07:38:52,787 INFO Processing source: Ammonia Energy Association <https://ammoniaenergy.org/articles/>
+2026-12-08 07:38:52,787 INFO Using configured RSS for Ammonia Energy Association: https://ammoniaenergy.org/articles/feed/
+2026-12-08 07:38:54,660 INFO Skip non-target-date RSS entry: https://ammoniaenergy.org/articles/adnoc-reaches-financial-close-for-mega-scale-ccs-ammonia-production-plant/ (Tue, 08 Dec 2026 01:20:52 +0000)
+2026-12-08 07:38:54,660 INFO Skip non-target-date RSS entry: https://ammoniaenergy.org/articles/german-government-publishes-national-action-plan-for-decarbonized-shipping/ (Tue, 08 Dec 2026 01:06:31 +0000)
+2026-12-08 07:38:54,660 INFO Skip non-target-date RSS entry: https://ammoniaenergy.org/articles/azane-orders-ammonia-bunker-barges-from-shandong-xinneng-shipbuilding/ (Tue, 08 Dec 2026 00:59:48 +0000)
+2026-12-08 07:38:59,385 INFO Skip non-target-date RSS entry: https://ammoniaenergy.org/articles/terra-clove-completes-maiden-voyage-on-ammonia-fuel/ (Fri, 27 Nov 2026 03:37:09 +0000)
+2026-12-08 07:38:59,385 INFO Skip non-target-date RSS entry: https://ammoniaenergy.org/articles/nyk-unveils-the-ammonia-fueled-medium-gas-carrier-izanami/ (Fri, 27 Nov 2026 01:47:32 +0000)
+2026-12-08 07:38:59,385 INFO Skip non-target-date RSS entry: https://ammoniaenergy.org/articles/acme-completes-fid-on-odisha-project/ (Fri, 27 Nov 2026 00:50:27 +0000)
+2026-12-08 07:38:59,386 INFO Skip non-target-date RSS entry: https://ammoniaenergy.org/articles/ammonia-to-power-system-approaches-deployment-in-pohang/ (Thu, 26 Nov 2026 07:23:13 +0000)
+2026-12-08 07:39:00,503 INFO Source complete: Ammonia Energy Association, new articles=3, refreshed=0, usable=3, status=healthy
+2026-12-08 07:39:00,503 INFO Processing source: H2 View <https://www.gasworld.com/h2-view/latest-news/>
+2026-12-08 07:39:02,097 WARNING Cloudflare challenge for https://www.gasworld.com/h2-view/latest-news/; retrying in 2s (1/3)
+2026-12-08 07:39:04,126 WARNING Cloudflare challenge for https://www.gasworld.com/h2-view/latest-news/; retrying in 5s (2/3)
+2026-12-08 07:39:09,168 WARNING Cloudflare challenge response: https://www.gasworld.com/h2-view/latest-news/
+2026-12-08 07:39:10,688 WARNING Cloudflare challenge for https://www.gasworld.com/h2-view/latest-news/; retrying in 2s (1/3)
+2026-12-08 07:39:12,704 WARNING Cloudflare challenge for https://www.gasworld.com/h2-view/latest-news/; retrying in 5s (2/3)
+2026-12-08 07:39:17,732 WARNING Cloudflare challenge response: https://www.gasworld.com/h2-view/latest-news/
+2026-12-08 07:39:17,733 WARNING TODO scraper needed for H2 View: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 07:39:17,733 WARNING Source degraded: H2 View (article fetch failures: Cloudflare access challenge (1))
+2026-12-08 07:39:17,733 INFO Source complete: H2 View, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:39:17,733 INFO Processing source: Hydrogen Tech World <https://hydrogentechworld.com/news-category/news>
+2026-12-08 07:39:17,733 INFO Using configured RSS for Hydrogen Tech World: https://hydrogentechworld.com/feed/
+2026-12-08 07:39:20,957 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/arcadia-efuels-selects-plug-power-for-danish-e-saf-project (Tue, 29 Sep 2026 14:12:22 +0000)
+2026-12-08 07:39:20,957 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/metacon-launches-20-mw-alkaline-electrolyzer-module (Tue, 29 Sep 2026 11:02:32 +0000)
+2026-12-08 07:39:20,958 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/nel-to-supply-pem-stacks-for-us-navy-submarines (Tue, 29 Sep 2026 07:32:10 +0000)
+2026-12-08 07:39:20,958 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/25000-hour-soec-stack-durability-results-published (Mon, 28 Sep 2026 06:58:26 +0000)
+2026-12-08 07:39:20,958 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/casale-to-engineer-and-supply-green-ammonia-plant-in-norway (Thu, 24 Sep 2026 07:47:03 +0000)
+2026-12-08 07:39:20,958 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/uniper-arcadia-sign-40000-ton-esaf-offtake-agreement (Wed, 23 Sep 2026 13:17:43 +0000)
+2026-12-08 07:39:20,958 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/siltrax-launches-2-6-kw-c2-fuel-cell-series (Wed, 23 Sep 2026 09:05:22 +0000)
+2026-12-08 07:39:20,958 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/ewe-awards-bilfinger-hydrogen-treatment-contract-for-huntorf (Tue, 22 Sep 2026 05:36:23 +0000)
+2026-12-08 07:39:20,959 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/velonix-supports-h%e2%82%82-pipeline-in-line-inspection-runs (Mon, 21 Sep 2026 11:52:54 +0000)
+2026-12-08 07:39:20,959 INFO Skip non-target-date RSS entry: https://hydrogentechworld.com/first-250-kw-aem-stacks-enter-commercial-operation (Mon, 21 Sep 2026 08:53:40 +0000)
+2026-12-08 07:39:20,959 INFO Source complete: Hydrogen Tech World, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:39:20,959 INFO Processing source: BloombergNEF Press <https://about.bnef.com/insights/type/press/>
+2026-12-08 07:39:20,959 INFO Using configured RSS for BloombergNEF Press: https://about.bnef.com/feed/?post_type=insights&type=press
+2026-12-08 07:39:23,653 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/ (Tue, 01 Dec 2026 18:01:30 +0000)
+2026-12-08 07:39:23,654 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/data-centers/data-center-power-demand-is-set-to-surge-raising-new-climate-challenges-bloombergnef/ (Wed, 11 Nov 2026 01:00:58 +0000)
+2026-12-08 07:39:23,654 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-energy/southeast-asia-could-unleash-funds-for-infrastructure-and-boost-energy-security-by-lifting-barriers-to-clean-power-procurement-bloombergnef/ (Thu, 22 Oct 2026 02:01:10 +0000)
+2026-12-08 07:39:23,654 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/commodities/bloombergnefs-transition-metals-outlook-2026-global-metal-supply-shortages-set-to-ease-but-copper-faces-a-332-billion-investment-gap/ (Tue, 20 Oct 2026 02:01:28 +0000)
+2026-12-08 07:39:23,654 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-energy/japans-energy-transition-enters-new-phase-shaped-by-rising-electricity-demand-and-energy-security-needs-per-bloombergnefs-new-energy-outlook-2026-japan/ (Tue, 15 Sep 2026 17:30:54 +0000)
+2026-12-08 07:39:23,654 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-energy/bloombergnefs-south-africa-transition-factbook-power-market-reform-and-private-investments-drive-energy-transition/ (Mon, 07 Sep 2026 03:01:54 +0000)
+2026-12-08 07:39:23,655 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-energy/bloombergnef-turkey-transition-factbook-2026-clean-power-growth-positions-turkey-for-the-next-phase-of-its-energy-transition/ (Wed, 24 Jun 2026 03:01:12 +0000)
+2026-12-08 07:39:23,655 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-transport/bloombergnefs-electric-vehicle-outlook-2026-global-ev-sales-set-for-another-record-breaking-year-but-growth-in-some-major-markets-slows/ (Tue, 16 Jun 2026 03:01:15 +0000)
+2026-12-08 07:39:23,655 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-energy/global-clean-energy-trade-rebounds-to-479-billion-in-2025-despite-tariffs-and-geopolitical-turmoil-bloombergnef/ (Wed, 27 May 2026 04:00:30 +0000)
+2026-12-08 07:39:23,655 INFO Skip non-target-date RSS entry: https://about.bnef.com/insights/clean-energy/bloombergnefs-new-energy-outlook-2026-transition-to-newer-technologies-expanded-electrification-to-strengthen-nations-energy-security/ (Tue, 19 May 2026 06:01:05 +0000)
+2026-12-08 07:39:23,655 INFO Source complete: BloombergNEF Press, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:39:23,655 INFO Processing source: MIT Technology Review Climate <https://www.technologyreview.com/topic/climate-change/>
+2026-12-08 07:39:23,655 INFO Using configured RSS for MIT Technology Review Climate: https://www.technologyreview.com/topic/climate-change/feed/
+2026-12-08 07:39:25,218 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/ (Wed, 02 Dec 2026 17:01:00 +0000)
+2026-12-08 07:39:25,218 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/ (Wed, 25 Nov 2026 17:00:00 +0000)
+2026-12-08 07:39:25,218 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/ (Tue, 24 Nov 2026 11:00:00 +0000)
+2026-12-08 07:39:25,219 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/ (Mon, 23 Nov 2026 11:00:00 +0000)
+2026-12-08 07:39:25,219 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/ (Thu, 19 Nov 2026 11:00:00 +0000)
+2026-12-08 07:39:25,219 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/17/1148742/hydropower-drought-colorado-river/ (Tue, 17 Nov 2026 17:52:10 +0000)
+2026-12-08 07:39:25,219 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/11/1148308/un-climate-talks/ (Wed, 11 Nov 2026 17:00:00 +0000)
+2026-12-08 07:39:25,219 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/09/1148166/the-climate-case-for-ai-has-not-been-made/ (Mon, 09 Nov 2026 10:00:00 +0000)
+2026-12-08 07:39:25,220 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/05/1148062/permitting-reform/ (Thu, 05 Nov 2026 10:00:00 +0000)
+2026-12-08 07:39:25,220 INFO Skip non-target-date RSS entry: https://www.technologyreview.com/2026/11/04/1148022/us-energy-midterm/ (Wed, 04 Nov 2026 17:08:00 +0000)
+2026-12-08 07:39:25,220 INFO Source complete: MIT Technology Review Climate, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:39:25,220 INFO Processing source: 网易知光谷 <https://m.163.com/news/sub/T1632726077385.html>
+2026-12-08 07:39:31,316 WARNING Fetch failed: https://m.163.com/feed (404 Client Error: Not Found for url: https://m.163.com/feed)
+2026-12-08 07:39:33,191 WARNING Fetch failed: https://m.163.com/rss (404 Client Error: Not Found for url: https://m.163.com/rss)
+2026-12-08 07:39:35,109 WARNING Fetch failed: https://m.163.com/atom.xml (404 Client Error: Not Found for url: https://m.163.com/atom.xml)
+2026-12-08 07:39:37,004 WARNING Fetch failed: https://m.163.com/feed.xml (404 Client Error: Not Found for url: https://m.163.com/feed.xml)
+2026-12-08 07:39:38,928 WARNING Fetch failed: https://m.163.com/rss.xml (404 Client Error: Not Found for url: https://m.163.com/rss.xml)
+2026-12-08 07:39:40,892 WARNING Fetch failed: https://m.163.com/index.xml (404 Client Error: Not Found for url: https://m.163.com/index.xml)
+2026-12-08 07:39:42,764 WARNING Fetch failed: https://m.163.com/news/sub/T1632726077385.html/feed (404 Client Error: Not Found for url: https://m.163.com/news/sub/T1632726077385.html/feed)
+2026-12-08 07:39:44,657 WARNING Fetch failed: https://m.163.com/news/sub/T1632726077385.html/rss (404 Client Error: Not Found for url: https://m.163.com/news/sub/T1632726077385.html/rss)
+2026-12-08 07:39:46,572 WARNING Fetch failed: https://m.163.com/news/sub/T1632726077385.html/atom.xml (404 Client Error: Not Found for url: https://m.163.com/news/sub/T1632726077385.html/atom.xml)
+2026-12-08 07:39:48,465 WARNING Fetch failed: https://m.163.com/news/sub/T1632726077385.html/feed.xml (404 Client Error: Not Found for url: https://m.163.com/news/sub/T1632726077385.html/feed.xml)
+2026-12-08 07:39:50,329 WARNING Fetch failed: https://m.163.com/news/sub/T1632726077385.html/rss.xml (404 Client Error: Not Found for url: https://m.163.com/news/sub/T1632726077385.html/rss.xml)
+2026-12-08 07:39:52,536 WARNING Fetch failed: https://m.163.com/news/sub/T1632726077385.html/index.xml (404 Client Error: Not Found for url: https://m.163.com/news/sub/T1632726077385.html/index.xml)
+2026-12-08 07:39:52,536 INFO No RSS discovered for https://m.163.com/news/sub/T1632726077385.html
+2026-12-08 07:40:23,348 INFO Source complete: 网易知光谷, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:40:23,348 INFO Processing source: 中国核电信息网-国内 <https://www.cnnpn.cn/channel/1.html?&page=1>
+2026-12-08 07:40:26,380 WARNING Fetch failed: https://www.cnnpn.cn/channel/1.html?&page=1 (404 Client Error: Not Found for url: https://www.cnnpn.cn/channel/1.html?&page=1)
+2026-12-08 07:40:28,508 WARNING Fetch failed: https://www.cnnpn.cn/feed (404 Client Error: Not Found for url: https://www.cnnpn.cn/feed)
+2026-12-08 07:40:30,617 WARNING Fetch failed: https://www.cnnpn.cn/rss (404 Client Error: Not Found for url: https://www.cnnpn.cn/rss)
+2026-12-08 07:40:32,848 WARNING Fetch failed: https://www.cnnpn.cn/atom.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/atom.xml)
+2026-12-08 07:40:35,082 WARNING Fetch failed: https://www.cnnpn.cn/feed.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/feed.xml)
+2026-12-08 07:40:37,524 WARNING Fetch failed: https://www.cnnpn.cn/rss.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/rss.xml)
+2026-12-08 07:40:39,871 WARNING Fetch failed: https://www.cnnpn.cn/index.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/index.xml)
+2026-12-08 07:40:39,871 INFO No RSS discovered for https://www.cnnpn.cn/channel/1.html?&page=1
+2026-12-08 07:40:42,318 WARNING Fetch failed: https://www.cnnpn.cn/channel/1.html?&page=1 (404 Client Error: Not Found for url: https://www.cnnpn.cn/channel/1.html?&page=1)
+2026-12-08 07:40:42,318 WARNING TODO scraper needed for 中国核电信息网-国内: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 07:40:42,319 WARNING Source degraded: 中国核电信息网-国内 (article fetch failures: HTTP 404 (1))
+2026-12-08 07:40:42,319 INFO Source complete: 中国核电信息网-国内, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:40:42,319 INFO Processing source: 中国核电信息网-国际 <https://www.cnnpn.cn/channel/4.html>
+2026-12-08 07:40:44,551 WARNING Fetch failed: https://www.cnnpn.cn/channel/4.html (404 Client Error: Not Found for url: https://www.cnnpn.cn/channel/4.html)
+2026-12-08 07:40:46,681 WARNING Fetch failed: https://www.cnnpn.cn/feed (404 Client Error: Not Found for url: https://www.cnnpn.cn/feed)
+2026-12-08 07:40:48,830 WARNING Fetch failed: https://www.cnnpn.cn/rss (404 Client Error: Not Found for url: https://www.cnnpn.cn/rss)
+2026-12-08 07:40:50,929 WARNING Fetch failed: https://www.cnnpn.cn/atom.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/atom.xml)
+2026-12-08 07:40:53,036 WARNING Fetch failed: https://www.cnnpn.cn/feed.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/feed.xml)
+2026-12-08 07:40:55,162 WARNING Fetch failed: https://www.cnnpn.cn/rss.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/rss.xml)
+2026-12-08 07:40:57,422 WARNING Fetch failed: https://www.cnnpn.cn/index.xml (404 Client Error: Not Found for url: https://www.cnnpn.cn/index.xml)
+2026-12-08 07:40:57,422 INFO No RSS discovered for https://www.cnnpn.cn/channel/4.html
+2026-12-08 07:40:59,521 WARNING Fetch failed: https://www.cnnpn.cn/channel/4.html (404 Client Error: Not Found for url: https://www.cnnpn.cn/channel/4.html)
+2026-12-08 07:40:59,522 WARNING TODO scraper needed for 中国核电信息网-国际: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 07:40:59,522 WARNING Source degraded: 中国核电信息网-国际 (article fetch failures: HTTP 404 (1))
+2026-12-08 07:40:59,522 INFO Source complete: 中国核电信息网-国际, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:40:59,522 INFO Processing source: 中国电力新闻网-新能源 <https://cpnn.com.cn/news/xny/>
+2026-12-08 07:41:05,975 WARNING Fetch failed: https://cpnn.com.cn/feed (404 Client Error: Not Found for url: https://cpnn.com.cn/feed)
+2026-12-08 07:41:07,703 WARNING Fetch failed: https://cpnn.com.cn/rss (404 Client Error: Not Found for url: https://cpnn.com.cn/rss)
+2026-12-08 07:41:09,432 WARNING Fetch failed: https://cpnn.com.cn/atom.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/atom.xml)
+2026-12-08 07:41:11,164 WARNING Fetch failed: https://cpnn.com.cn/feed.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/feed.xml)
+2026-12-08 07:41:12,893 WARNING Fetch failed: https://cpnn.com.cn/rss.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/rss.xml)
+2026-12-08 07:41:14,635 WARNING Fetch failed: https://cpnn.com.cn/index.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/index.xml)
+2026-12-08 07:41:16,364 WARNING Fetch failed: https://cpnn.com.cn/news/xny/feed (404 Client Error: Not Found for url: https://cpnn.com.cn/news/xny/feed)
+2026-12-08 07:41:18,095 WARNING Fetch failed: https://cpnn.com.cn/news/xny/rss (404 Client Error: Not Found for url: https://cpnn.com.cn/news/xny/rss)
+2026-12-08 07:41:19,824 WARNING Fetch failed: https://cpnn.com.cn/news/xny/atom.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/xny/atom.xml)
+2026-12-08 07:41:21,553 WARNING Fetch failed: https://cpnn.com.cn/news/xny/feed.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/xny/feed.xml)
+2026-12-08 07:41:23,285 WARNING Fetch failed: https://cpnn.com.cn/news/xny/rss.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/xny/rss.xml)
+2026-12-08 07:41:25,034 WARNING Fetch failed: https://cpnn.com.cn/news/xny/index.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/xny/index.xml)
+2026-12-08 07:41:25,034 INFO No RSS discovered for https://cpnn.com.cn/news/xny/
+2026-12-08 07:41:33,660 WARNING Source degraded: 中国电力新闻网-新能源 (no target-date articles were collected)
+2026-12-08 07:41:33,660 INFO Source complete: 中国电力新闻网-新能源, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:41:33,660 INFO Processing source: 中国电力新闻网-科技 <https://cpnn.com.cn/news/kj/>
+2026-12-08 07:41:37,383 WARNING Fetch failed: https://cpnn.com.cn/feed (404 Client Error: Not Found for url: https://cpnn.com.cn/feed)
+2026-12-08 07:41:39,139 WARNING Fetch failed: https://cpnn.com.cn/rss (404 Client Error: Not Found for url: https://cpnn.com.cn/rss)
+2026-12-08 07:41:40,877 WARNING Fetch failed: https://cpnn.com.cn/atom.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/atom.xml)
+2026-12-08 07:41:42,605 WARNING Fetch failed: https://cpnn.com.cn/feed.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/feed.xml)
+2026-12-08 07:41:44,335 WARNING Fetch failed: https://cpnn.com.cn/rss.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/rss.xml)
+2026-12-08 07:41:46,065 WARNING Fetch failed: https://cpnn.com.cn/index.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/index.xml)
+2026-12-08 07:41:47,794 WARNING Fetch failed: https://cpnn.com.cn/news/kj/feed (404 Client Error: Not Found for url: https://cpnn.com.cn/news/kj/feed)
+2026-12-08 07:41:49,524 WARNING Fetch failed: https://cpnn.com.cn/news/kj/rss (404 Client Error: Not Found for url: https://cpnn.com.cn/news/kj/rss)
+2026-12-08 07:41:51,253 WARNING Fetch failed: https://cpnn.com.cn/news/kj/atom.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/kj/atom.xml)
+2026-12-08 07:41:52,994 WARNING Fetch failed: https://cpnn.com.cn/news/kj/feed.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/kj/feed.xml)
+2026-12-08 07:41:54,726 WARNING Fetch failed: https://cpnn.com.cn/news/kj/rss.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/kj/rss.xml)
+2026-12-08 07:41:56,468 WARNING Fetch failed: https://cpnn.com.cn/news/kj/index.xml (404 Client Error: Not Found for url: https://cpnn.com.cn/news/kj/index.xml)
+2026-12-08 07:41:56,469 INFO No RSS discovered for https://cpnn.com.cn/news/kj/
+2026-12-08 07:42:11,188 INFO Source complete: 中国电力新闻网-科技, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 07:42:11,188 INFO Processing source: 科学网新闻 <https://news.sciencenet.cn/morenews-V-1.aspx>
+2026-12-08 07:42:11,188 INFO Using configured RSS for 科学网新闻: https://www.sciencenet.cn/xml/news-0.aspx?news=0
+2026-12-08 07:42:14,598 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576027.shtm (2026-12-08 15:32)
+2026-12-08 07:42:14,599 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576025.shtm (2026-12-08 15:32)
+2026-12-08 07:42:14,599 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576024.shtm (2026-12-08 15:32)
+2026-12-08 07:42:14,599 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576022.shtm (2026-12-08 15:07)
+2026-12-08 07:42:14,599 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576021.shtm (2026-12-08 13:58)
+2026-12-08 07:42:14,599 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576020.shtm (2026-12-08 13:44)
+2026-12-08 07:42:14,599 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576019.shtm (2026-12-08 13:43)
+2026-12-08 07:42:14,600 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576018.shtm (2026-12-08 13:43)
+2026-12-08 07:42:14,600 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576017.shtm (2026-12-08 13:43)
+2026-12-08 07:42:14,600 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576016.shtm (2026-12-08 13:41)
+2026-12-08 07:42:14,600 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576015.shtm (2026-12-08 12:36)
+2026-12-08 07:42:14,600 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576014.shtm (2026-12-08 11:18)
+2026-12-08 07:42:14,600 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576013.shtm (2026-12-08 10:56)
+2026-12-08 07:42:14,600 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576012.shtm (2026-12-08 10:31)
+2026-12-08 07:42:14,601 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576011.shtm (2026-12-08 10:06)
+2026-12-08 07:42:14,601 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576010.shtm (2026-12-08 09:55)
+2026-12-08 07:42:14,601 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576009.shtm (2026-12-08 09:35)
+2026-12-08 07:42:14,601 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576008.shtm (2026-12-08 09:34)
+2026-12-08 07:42:14,601 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576007.shtm (2026-12-08 09:34)
+2026-12-08 07:42:14,601 INFO Skip non-target-date RSS entry: http://news.sciencenet.cn/htmlnews/2026/12/576006.shtm (2026-12-08 09:34)
+2026-12-08 07:42:14,601 INFO Source complete: 科学网新闻, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:42:14,602 INFO Processing source: 新华网科技 <https://www.news.cn/tech/index.html>
+2026-12-08 07:42:32,937 INFO Source complete: 新华网科技, new articles=7, refreshed=0, usable=7, status=healthy
+2026-12-08 07:42:32,938 INFO Processing source: 国际太阳能光伏网 <https://solar.in-en.com/news/>
+2026-12-08 07:42:36,699 WARNING Fetch failed: https://solar.in-en.com/news/SolarPV/ (403 Client Error: Forbidden for url: https://solar.in-en.com/news/SolarPV/)
+2026-12-08 07:43:14,076 INFO Source complete: 国际太阳能光伏网, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 07:43:14,076 INFO Processing source: Renewables Now <https://renewablesnow.com/news/>
+2026-12-08 07:43:14,148 WARNING robots.txt unavailable for https://renewablesnow.com: HTTP 403
+2026-12-08 07:43:15,677 WARNING Cloudflare challenge for https://renewablesnow.com/news/; retrying in 2s (1/3)
+2026-12-08 07:43:17,707 WARNING Cloudflare challenge for https://renewablesnow.com/news/; retrying in 5s (2/3)
+2026-12-08 07:43:22,726 WARNING Cloudflare challenge response: https://renewablesnow.com/news/
+2026-12-08 07:43:26,513 WARNING Cloudflare challenge for https://renewablesnow.com/rss; retrying in 2s (1/3)
+2026-12-08 07:43:28,530 WARNING Cloudflare challenge for https://renewablesnow.com/rss; retrying in 5s (2/3)
+2026-12-08 07:43:33,551 WARNING Cloudflare challenge response: https://renewablesnow.com/rss
+2026-12-08 07:43:35,072 WARNING Cloudflare challenge for https://renewablesnow.com/atom.xml; retrying in 2s (1/3)
+2026-12-08 07:43:37,101 WARNING Cloudflare challenge for https://renewablesnow.com/atom.xml; retrying in 5s (2/3)
+2026-12-08 07:43:42,129 WARNING Cloudflare challenge response: https://renewablesnow.com/atom.xml
+2026-12-08 07:43:44,053 WARNING Fetch failed: https://renewablesnow.com/feed.xml (404 Client Error: Not Found for url: https://renewablesnow.com/feed.xml)
+2026-12-08 07:43:45,562 WARNING Cloudflare challenge for https://renewablesnow.com/rss.xml; retrying in 2s (1/3)
+2026-12-08 07:43:47,579 WARNING Cloudflare challenge for https://renewablesnow.com/rss.xml; retrying in 5s (2/3)
+2026-12-08 07:43:52,599 WARNING Cloudflare challenge response: https://renewablesnow.com/rss.xml
+2026-12-08 07:43:54,126 WARNING Cloudflare challenge for https://renewablesnow.com/index.xml; retrying in 2s (1/3)
+2026-12-08 07:43:56,154 WARNING Cloudflare challenge for https://renewablesnow.com/index.xml; retrying in 5s (2/3)
+2026-12-08 07:44:01,184 WARNING Cloudflare challenge response: https://renewablesnow.com/index.xml
+2026-12-08 07:44:01,184 INFO No RSS discovered for https://renewablesnow.com/news/
+2026-12-08 07:44:02,712 WARNING Cloudflare challenge for https://renewablesnow.com/news/; retrying in 2s (1/3)
+2026-12-08 07:44:04,742 WARNING Cloudflare challenge for https://renewablesnow.com/news/; retrying in 5s (2/3)
+2026-12-08 07:44:09,759 WARNING Cloudflare challenge response: https://renewablesnow.com/news/
+2026-12-08 07:44:09,760 WARNING TODO scraper needed for Renewables Now: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 07:44:09,760 WARNING Source degraded: Renewables Now (article fetch failures: Cloudflare access challenge (1))
+2026-12-08 07:44:09,760 INFO Source complete: Renewables Now, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:44:09,760 INFO Processing source: 索比光伏-综合新闻 <https://news.solarbe.com/>
+2026-12-08 07:44:14,000 WARNING Fetch failed: https://news.solarbe.com/feed (404 Client Error: Not Found for url: https://news.solarbe.com/feed)
+2026-12-08 07:44:15,730 WARNING Fetch failed: https://news.solarbe.com/rss (404 Client Error: Not Found for url: https://news.solarbe.com/rss)
+2026-12-08 07:44:17,469 WARNING Fetch failed: https://news.solarbe.com/atom.xml (404 Client Error: Not Found for url: https://news.solarbe.com/atom.xml)
+2026-12-08 07:44:19,198 WARNING Fetch failed: https://news.solarbe.com/feed.xml (404 Client Error: Not Found for url: https://news.solarbe.com/feed.xml)
+2026-12-08 07:44:20,927 WARNING Fetch failed: https://news.solarbe.com/rss.xml (404 Client Error: Not Found for url: https://news.solarbe.com/rss.xml)
+2026-12-08 07:44:22,661 WARNING Fetch failed: https://news.solarbe.com/index.xml (404 Client Error: Not Found for url: https://news.solarbe.com/index.xml)
+2026-12-08 07:44:22,661 INFO No RSS discovered for https://news.solarbe.com/
+2026-12-08 07:45:03,758 INFO Source complete: 索比光伏-综合新闻, new articles=20, refreshed=0, usable=20, status=healthy
+2026-12-08 07:45:03,759 INFO Skip source: 中国新能源网-新闻 (备注包含“无法访问”)
+2026-12-08 07:45:03,759 INFO Processing source: IT之家 <https://discovery.ithome.com/>
+2026-12-08 07:45:12,552 INFO IT之家科学探索主页提供 30 条候选
+2026-12-08 07:45:12,553 INFO Using configured RSS for IT之家: https://www.ithome.com/rss/
+2026-12-08 07:45:14,771 INFO IT之家原站 RSS 补充 59 条候选
+2026-12-08 07:45:16,607 WARNING Retrying (Retry(total=2, connect=3, read=2, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /robots.txt
+2026-12-08 07:45:19,680 WARNING Retrying (Retry(total=1, connect=3, read=1, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /robots.txt
+2026-12-08 07:45:24,735 WARNING Retrying (Retry(total=0, connect=3, read=0, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /robots.txt
+2026-12-08 07:45:25,925 WARNING robots.txt fetch failed for https://uiedtool.com: HTTPSConnectionPool(host='uiedtool.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-12-08 07:45:28,535 WARNING Retrying (Retry(total=2, connect=3, read=2, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /rss-proxy/rss
+2026-12-08 07:45:31,520 WARNING Retrying (Retry(total=1, connect=3, read=1, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /rss-proxy/rss
+2026-12-08 07:45:36,557 WARNING Retrying (Retry(total=0, connect=3, read=0, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /rss-proxy/rss
+2026-12-08 07:45:37,620 WARNING Fetch failed: https://uiedtool.com/rss-proxy/rss (HTTPSConnectionPool(host='uiedtool.com', port=443): Max retries exceeded with url: /rss-proxy/rss (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))))
+2026-12-08 07:45:37,621 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/626.htm (2026-12-08T15:26:32.1100000+08:00)
+2026-12-08 07:45:37,621 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/599.htm (Tue, 08 Dec 2026 07:14:12 GMT)
+2026-12-08 07:45:37,621 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/549.htm (2026-12-08T14:49:57.9800000+08:00)
+2026-12-08 07:45:37,621 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/597.htm (Tue, 08 Dec 2026 07:13:24 GMT)
+2026-12-08 07:45:37,621 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/400.htm (2026-12-08T10:47:58.7130000+08:00)
+2026-12-08 07:45:37,622 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/595.htm (Tue, 08 Dec 2026 07:12:42 GMT)
+2026-12-08 07:45:37,622 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/381.htm (2026-12-08T09:54:18.4630000+08:00)
+2026-12-08 07:45:37,622 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/591.htm (Tue, 08 Dec 2026 07:10:42 GMT)
+2026-12-08 07:45:37,622 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/342.htm (2026-12-08T08:59:49.9300000+08:00)
+2026-12-08 07:45:37,622 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/580.htm (Tue, 08 Dec 2026 07:06:09 GMT)
+2026-12-08 07:45:37,622 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/341.htm (2026-12-08T08:58:14.2670000+08:00)
+2026-12-08 07:45:37,623 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/579.htm (Tue, 08 Dec 2026 07:05:57 GMT)
+2026-12-08 07:45:37,623 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/334.htm (2026-12-08T08:31:46.0100000+08:00)
+2026-12-08 07:45:37,623 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/578.htm (Tue, 08 Dec 2026 07:05:52 GMT)
+2026-12-08 07:45:39,280 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/567.htm (Tue, 08 Dec 2026 07:02:32 GMT)
+2026-12-08 07:45:40,935 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/563.htm (Tue, 08 Dec 2026 06:57:37 GMT)
+2026-12-08 07:45:42,597 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/562.htm (Tue, 08 Dec 2026 06:56:21 GMT)
+2026-12-08 07:45:44,250 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/560.htm (Tue, 08 Dec 2026 06:56:03 GMT)
+2026-12-08 07:45:45,905 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/559.htm (Tue, 08 Dec 2026 06:53:38 GMT)
+2026-12-08 07:45:47,562 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/558.htm (Tue, 08 Dec 2026 06:53:00 GMT)
+2026-12-08 07:45:50,876 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/548.htm (Tue, 08 Dec 2026 06:46:36 GMT)
+2026-12-08 07:45:52,532 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/547.htm (Tue, 08 Dec 2026 06:43:29 GMT)
+2026-12-08 07:45:54,186 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/545.htm (Tue, 08 Dec 2026 06:42:31 GMT)
+2026-12-08 07:45:55,834 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/544.htm (Tue, 08 Dec 2026 06:40:24 GMT)
+2026-12-08 07:45:55,834 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/776.htm (2026-12-06T21:45:39.9470000+08:00)
+2026-12-08 07:45:55,835 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/543.htm (Tue, 08 Dec 2026 06:39:05 GMT)
+2026-12-08 07:45:55,835 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/773.htm (2026-12-06T21:25:18.6130000+08:00)
+2026-12-08 07:45:55,835 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/542.htm (Tue, 08 Dec 2026 06:35:55 GMT)
+2026-12-08 07:45:55,835 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/764.htm (2026-12-06T20:18:41.2430000+08:00)
+2026-12-08 07:45:55,835 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/541.htm (Tue, 08 Dec 2026 06:31:42 GMT)
+2026-12-08 07:45:55,836 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/715.htm (2026-12-06T17:08:31.4930000+08:00)
+2026-12-08 07:45:55,836 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/540.htm (Tue, 08 Dec 2026 06:30:07 GMT)
+2026-12-08 07:45:55,836 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/711.htm (2026-12-06T16:57:30.2970000+08:00)
+2026-12-08 07:45:55,836 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/537.htm (Tue, 08 Dec 2026 06:27:54 GMT)
+2026-12-08 07:45:55,836 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/698.htm (2026-12-06T15:52:58.5400000+08:00)
+2026-12-08 07:45:55,836 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/519.htm (Tue, 08 Dec 2026 06:22:07 GMT)
+2026-12-08 07:45:55,836 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/697.htm (2026-12-06T15:52:18.4170000+08:00)
+2026-12-08 07:45:55,837 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/518.htm (Tue, 08 Dec 2026 06:22:02 GMT)
+2026-12-08 07:45:55,837 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/687.htm (2026-12-06T15:21:07.7970000+08:00)
+2026-12-08 07:45:55,837 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/514.htm (Tue, 08 Dec 2026 06:21:37 GMT)
+2026-12-08 07:45:55,837 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/676.htm (2026-12-06T14:39:36.2570000+08:00)
+2026-12-08 07:45:55,837 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/508.htm (Tue, 08 Dec 2026 06:20:03 GMT)
+2026-12-08 07:45:55,837 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/672.htm (2026-12-06T14:28:03.6500000+08:00)
+2026-12-08 07:45:55,838 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/507.htm (Tue, 08 Dec 2026 06:14:49 GMT)
+2026-12-08 07:45:55,838 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/670.htm (2026-12-06T14:12:48.7230000+08:00)
+2026-12-08 07:45:55,838 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/503.htm (Tue, 08 Dec 2026 06:07:24 GMT)
+2026-12-08 07:45:55,838 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/037/657.htm (2026-12-06T13:18:45.8430000+08:00)
+2026-12-08 07:45:55,838 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/502.htm (Tue, 08 Dec 2026 06:06:35 GMT)
+2026-12-08 07:45:55,838 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/500.htm (Tue, 08 Dec 2026 06:01:18 GMT)
+2026-12-08 07:45:55,839 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/499.htm (Tue, 08 Dec 2026 05:55:52 GMT)
+2026-12-08 07:45:55,839 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/498.htm (Tue, 08 Dec 2026 05:52:01 GMT)
+2026-12-08 07:45:55,839 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/497.htm (Tue, 08 Dec 2026 05:50:33 GMT)
+2026-12-08 07:45:55,839 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/495.htm (Tue, 08 Dec 2026 05:44:51 GMT)
+2026-12-08 07:45:55,839 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/494.htm (Tue, 08 Dec 2026 05:37:49 GMT)
+2026-12-08 07:45:55,839 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/493.htm (Tue, 08 Dec 2026 05:27:16 GMT)
+2026-12-08 07:45:55,840 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/491.htm (Tue, 08 Dec 2026 05:07:09 GMT)
+2026-12-08 07:45:55,840 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/490.htm (Tue, 08 Dec 2026 04:53:45 GMT)
+2026-12-08 07:45:55,840 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/489.htm (Tue, 08 Dec 2026 04:31:48 GMT)
+2026-12-08 07:45:55,840 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/487.htm (Tue, 08 Dec 2026 04:16:34 GMT)
+2026-12-08 07:45:55,840 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/486.htm (Tue, 08 Dec 2026 04:09:21 GMT)
+2026-12-08 07:45:55,840 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/485.htm (Tue, 08 Dec 2026 04:01:12 GMT)
+2026-12-08 07:45:55,841 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/484.htm (Tue, 08 Dec 2026 03:59:00 GMT)
+2026-12-08 07:45:55,841 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/482.htm (Tue, 08 Dec 2026 03:53:28 GMT)
+2026-12-08 07:45:55,841 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/481.htm (Tue, 08 Dec 2026 03:49:00 GMT)
+2026-12-08 07:45:55,841 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/480.htm (Tue, 08 Dec 2026 03:48:39 GMT)
+2026-12-08 07:45:55,841 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/479.htm (Tue, 08 Dec 2026 03:47:55 GMT)
+2026-12-08 07:45:55,841 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/469.htm (Tue, 08 Dec 2026 03:43:03 GMT)
+2026-12-08 07:45:55,842 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/468.htm (Tue, 08 Dec 2026 03:42:56 GMT)
+2026-12-08 07:45:55,842 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/456.htm (Tue, 08 Dec 2026 03:38:33 GMT)
+2026-12-08 07:45:55,842 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/450.htm (Tue, 08 Dec 2026 03:36:59 GMT)
+2026-12-08 07:45:55,842 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/430.htm (Tue, 08 Dec 2026 03:29:40 GMT)
+2026-12-08 07:45:55,842 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/419.htm (Tue, 08 Dec 2026 03:27:01 GMT)
+2026-12-08 07:45:55,842 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/418.htm (Tue, 08 Dec 2026 03:26:47 GMT)
+2026-12-08 07:45:55,843 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/412.htm (Tue, 08 Dec 2026 03:16:26 GMT)
+2026-12-08 07:45:55,843 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/410.htm (Tue, 08 Dec 2026 03:13:52 GMT)
+2026-12-08 07:45:55,843 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/409.htm (Tue, 08 Dec 2026 03:12:27 GMT)
+2026-12-08 07:45:55,843 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/408.htm (Tue, 08 Dec 2026 03:08:00 GMT)
+2026-12-08 07:45:55,843 INFO Skip non-target-date RSS entry: https://www.ithome.com/1/038/407.htm (Tue, 08 Dec 2026 03:07:53 GMT)
+2026-12-08 07:45:56,983 INFO Source complete: IT之家, new articles=11, refreshed=0, usable=11, status=healthy
+2026-12-08 07:45:56,983 INFO Processing source: 光伏测试网 <http://www.testpv.com/portal.php?mod=list&catid=20>
+2026-12-08 07:46:08,409 INFO Source complete: 光伏测试网, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 07:46:08,410 INFO Processing source: 国际能源网 <https://www.in-en.com/article/>
+2026-12-08 07:46:09,640 INFO Source complete: 国际能源网, new articles=7, refreshed=0, usable=7, status=healthy
+2026-12-08 07:46:09,640 INFO Processing source: 中国能源网 <https://www.china5e.com/news/>
+2026-12-08 07:46:09,739 WARNING Source degraded: 中国能源网 (no target-date articles were collected)
+2026-12-08 07:46:09,739 INFO Source complete: 中国能源网, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:46:09,739 INFO Processing source: 我爱电车网 <https://www.xevcar.com/>
+2026-12-08 07:46:10,964 INFO Source complete: 我爱电车网, new articles=3, refreshed=0, usable=3, status=healthy
+2026-12-08 07:46:10,964 INFO Processing source: 北极星储能网 <https://chuneng.bjx.com.cn/>
+2026-12-08 07:46:11,063 WARNING Source degraded: 北极星储能网 (no target-date articles were collected)
+2026-12-08 07:46:11,063 INFO Source complete: 北极星储能网, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:46:11,063 INFO Processing source: INSIDEEVs <https://insideevs.com/news/>
+2026-12-08 07:46:11,063 INFO Using configured RSS for INSIDEEVs: https://insideevs.com/rss/news/all/
+2026-12-08 07:46:12,726 INFO Skip non-target-date RSS entry: https://insideevs.com/news/818035/tesla-cybertruck-portal-axles-unplugged-performance/ (Tue, 08 Dec 2026 07:30:28 +0000)
+2026-12-08 07:46:12,726 INFO Skip non-target-date RSS entry: https://insideevs.com/news/816881/chevrolet-bolt-maintenance-guide/ (Mon, 07 Dec 2026 20:48:09 +0000)
+2026-12-08 07:46:12,726 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec/ (Mon, 07 Dec 2026 18:56:33 +0000)
+2026-12-08 07:46:12,726 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817993/ev-resale-data-study-germany/ (Mon, 07 Dec 2026 16:50:21 +0000)
+2026-12-08 07:46:22,652 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817915/mercedes-patents-ev-exhaust-flames/ (Sun, 06 Dec 2026 15:04:47 +0000)
+2026-12-08 07:46:22,652 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/ (Fri, 04 Dec 2026 21:56:45 +0000)
+2026-12-08 07:46:22,652 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817826/electric-sedans-group-range-test/ (Fri, 04 Dec 2026 13:44:52 +0000)
+2026-12-08 07:46:22,652 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817701/chinese-car-ban-vote-us/ (Thu, 03 Dec 2026 23:32:51 +0000)
+2026-12-08 07:46:22,653 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/ (Thu, 03 Dec 2026 23:01:38 +0000)
+2026-12-08 07:46:22,653 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817702/toyota-ev-self-driving-chip/ (Thu, 03 Dec 2026 18:28:55 +0000)
+2026-12-08 07:46:22,653 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/ (Thu, 03 Dec 2026 18:12:52 +0000)
+2026-12-08 07:46:22,653 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817700/used-ev-owners-range-loss/ (Thu, 03 Dec 2026 17:50:17 +0000)
+2026-12-08 07:46:22,653 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/ (Thu, 03 Dec 2026 14:00:00 +0000)
+2026-12-08 07:46:22,654 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817667/eu-made-evs-new-rules/ (Thu, 03 Dec 2026 13:37:24 +0000)
+2026-12-08 07:46:22,654 INFO Skip non-target-date RSS entry: https://insideevs.com/news/817376/slate-truck-solar-tonneau-cover/ (Thu, 03 Dec 2026 12:01:00 +0000)
+2026-12-08 07:46:23,777 INFO Source complete: INSIDEEVs, new articles=5, refreshed=0, usable=5, status=healthy
+2026-12-08 07:46:23,777 INFO Processing source: EnergyTrend储能 <https://www.energytrend.cn/news/>
+2026-12-08 07:46:23,778 INFO Using configured RSS for EnergyTrend储能: https://www.energytrend.cn/rss.xml
+2026-12-08 07:46:28,419 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261208-149498.html (Tue, 08 Dec 2026 06:36:37 +0800)
+2026-12-08 07:46:28,419 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261208-149496.html (Tue, 08 Dec 2026 06:35:27 +0800)
+2026-12-08 07:46:28,419 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261208-149493.html (Tue, 08 Dec 2026 06:34:29 +0800)
+2026-12-08 07:46:35,946 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261204-149481.html (Fri, 04 Dec 2026 09:53:31 +0800)
+2026-12-08 07:46:35,946 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261204-149479.html (Fri, 04 Dec 2026 09:46:38 +0800)
+2026-12-08 07:46:35,947 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261204-149476.html (Fri, 04 Dec 2026 09:37:36 +0800)
+2026-12-08 07:46:35,947 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261204-149473.html (Fri, 04 Dec 2026 09:36:36 +0800)
+2026-12-08 07:46:35,947 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261203-149469.html (Thu, 03 Dec 2026 09:25:29 +0800)
+2026-12-08 07:46:35,947 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261203-149467.html (Thu, 03 Dec 2026 07:40:49 +0800)
+2026-12-08 07:46:35,948 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261203-149464.html (Thu, 03 Dec 2026 07:12:08 +0800)
+2026-12-08 07:46:35,948 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261203-149461.html (Thu, 03 Dec 2026 07:10:30 +0800)
+2026-12-08 07:46:35,948 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261202-149453.html (Wed, 02 Dec 2026 09:51:37 +0800)
+2026-12-08 07:46:35,948 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261202-149451.html (Wed, 02 Dec 2026 09:50:25 +0800)
+2026-12-08 07:46:35,949 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261202-149449.html (Wed, 02 Dec 2026 09:47:44 +0800)
+2026-12-08 07:46:35,949 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261202-149447.html (Wed, 02 Dec 2026 09:45:39 +0800)
+2026-12-08 07:46:35,949 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261202-149445.html (Wed, 02 Dec 2026 09:44:19 +0800)
+2026-12-08 07:46:35,949 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261202-149443.html (Wed, 02 Dec 2026 09:42:53 +0800)
+2026-12-08 07:46:35,949 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261202-149441.html (Wed, 02 Dec 2026 09:40:45 +0800)
+2026-12-08 07:46:35,950 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261201-149438.html (Tue, 01 Dec 2026 07:31:51 +0800)
+2026-12-08 07:46:35,950 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261201-149435.html (Tue, 01 Dec 2026 07:30:50 +0800)
+2026-12-08 07:46:35,950 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261201-149433.html (Tue, 01 Dec 2026 07:28:14 +0800)
+2026-12-08 07:46:35,950 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261201-149431.html (Tue, 01 Dec 2026 07:26:16 +0800)
+2026-12-08 07:46:35,951 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261201-149426.html (Tue, 01 Dec 2026 07:22:27 +0800)
+2026-12-08 07:46:35,951 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261201-149424.html (Tue, 01 Dec 2026 07:21:19 +0800)
+2026-12-08 07:46:35,951 INFO Skip non-target-date RSS entry: https://www.energytrend.cn/news/20261201-149421.html (Tue, 01 Dec 2026 07:01:04 +0800)
+2026-12-08 07:46:37,096 INFO Source complete: EnergyTrend储能, new articles=4, refreshed=0, usable=4, status=healthy
+2026-12-08 07:46:37,096 INFO Processing source: NE时代 <https://www.ne-time.cn/>
+2026-12-08 07:47:28,403 INFO Source complete: NE时代, new articles=9, refreshed=0, usable=9, status=healthy
+2026-12-08 07:47:28,403 INFO Processing source: 电池网 <https://www.itdcw.com/news/>
+2026-12-08 07:47:29,647 INFO Source complete: 电池网, new articles=6, refreshed=0, usable=6, status=healthy
+2026-12-08 07:47:29,647 INFO Skip source: X-MOL (备注包含“需账号登录”)
+2026-12-08 07:47:29,647 INFO Processing source: Data Center Knowledge <https://www.datacenterknowledge.com/latest-news>
+2026-12-08 07:47:41,065 INFO Source complete: Data Center Knowledge, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 07:47:41,065 INFO Processing source: 少数派 <https://sspai.com/>
+2026-12-08 07:47:41,065 INFO Using UIED discovery feed for original source 少数派: https://uiedtool.com/sspai-proxy/feed
+2026-12-08 07:47:45,039 WARNING Retrying (Retry(total=2, connect=3, read=2, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /sspai-proxy/feed
+2026-12-08 07:47:48,148 WARNING Retrying (Retry(total=1, connect=3, read=1, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /sspai-proxy/feed
+2026-12-08 07:47:53,488 WARNING Retrying (Retry(total=0, connect=3, read=0, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /sspai-proxy/feed
+2026-12-08 07:47:55,327 WARNING Fetch failed: https://uiedtool.com/sspai-proxy/feed (HTTPSConnectionPool(host='uiedtool.com', port=443): Max retries exceeded with url: /sspai-proxy/feed (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))))
+2026-12-08 07:47:55,327 WARNING RSS unavailable or empty for 少数派; falling back to listing scraper
+2026-12-08 07:48:31,884 WARNING discarding data: https://sspai.com/a/KemM2K
+2026-12-08 07:49:20,185 INFO Source complete: 少数派, new articles=5, refreshed=0, usable=5, status=healthy
+2026-12-08 07:49:20,186 INFO Processing source: 量子位 <https://www.qbitai.com/>
+2026-12-08 07:50:19,548 INFO Source complete: 量子位, new articles=11, refreshed=0, usable=11, status=healthy
+2026-12-08 07:50:19,548 INFO Processing source: 国家能源局—通知 <https://www.nea.gov.cn/policy/tz.htm>
+2026-12-08 07:50:21,996 INFO Source complete: 国家能源局—通知, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:50:21,996 INFO Processing source: 国家能源局—公告 <https://www.nea.gov.cn/policy/gg.htm>
+2026-12-08 07:50:23,801 INFO Source complete: 国家能源局—公告, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:50:23,802 INFO Processing source: 工业和信息化部—文件公示 <https://www.miit.gov.cn/zwgk/wjgs/index.html>
+2026-12-08 07:50:28,746 INFO Source complete: 工业和信息化部—文件公示, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:50:28,746 INFO Processing source: 科学技术部—通知通告 <https://www.most.gov.cn/tztg/>
+2026-12-08 07:50:36,164 INFO Source complete: 科学技术部—通知通告, new articles=1, refreshed=0, usable=1, status=healthy
+2026-12-08 07:50:36,164 INFO Processing source: 自然资源部—通知公告 <https://www.mnr.gov.cn/gk/tzgg/>
+2026-12-08 07:50:46,177 WARNING Retrying (Retry(total=2, connect=2, read=3, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72f1eb493c10>: Failed to resolve 'www.mnr.gov.cn' ([Errno -3] Temporary failure in name resolution)")': /robots.txt
+2026-12-08 07:50:55,248 WARNING Retrying (Retry(total=1, connect=1, read=3, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72f1eb493e10>: Failed to resolve 'www.mnr.gov.cn' ([Errno -3] Temporary failure in name resolution)")': /robots.txt
+2026-12-08 07:51:09,148 WARNING Retrying (Retry(total=0, connect=0, read=3, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72f1eb490ad0>: Failed to resolve 'www.mnr.gov.cn' ([Errno -3] Temporary failure in name resolution)")': /robots.txt
+2026-12-08 07:51:16,780 WARNING robots.txt fetch failed for https://www.mnr.gov.cn: HTTPSConnectionPool(host='www.mnr.gov.cn', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72f1ebcca650>: Failed to resolve 'www.mnr.gov.cn' ([Errno -3] Temporary failure in name resolution)"))
+2026-12-08 07:51:16,781 WARNING robots.txt unavailable (ConnectionError); strict check deferred: https://www.mnr.gov.cn/gk/tzgg/
+2026-12-08 07:51:16,781 WARNING MNR primary unavailable (robots.txt unavailable (ConnectionError); strict check deferred); partial official republications from https://www.cgs.gov.cn/zcwj/
+2026-12-08 07:51:31,940 INFO Source complete: 自然资源部—通知公告, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:51:31,940 INFO Processing source: 交通运输部—其他政策性文件 <https://xxgk.mot.gov.cn/2020/zhengce/qtwjlist.html>
+2026-12-08 07:51:36,366 INFO Source complete: 交通运输部—其他政策性文件, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:51:36,366 INFO Processing source: 商务部—政策发布 <https://www.mofcom.gov.cn/zcfb/index.html>
+2026-12-08 07:51:36,948 WARNING blocked by robots.txt: https://www.mofcom.gov.cn/zcfb/index.html
+2026-12-08 07:51:36,948 WARNING Source degraded: 商务部—政策发布 (article fetch failures: blocked by robots.txt)
+2026-12-08 07:51:36,948 INFO Source complete: 商务部—政策发布, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 07:51:36,948 INFO Processing source: 应急管理部—通知公告 <https://www.mem.gov.cn/gk/tzgg/>
+2026-12-08 07:51:43,980 INFO Source complete: 应急管理部—通知公告, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 07:51:43,980 INFO Processing source: 国家数据局—政策发布 <https://www.nda.gov.cn/sjj/zwgk/zcfb/list/index_pc_1.html>
+2026-12-08 07:51:46,191 INFO Source complete: 国家数据局—政策发布, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:51:46,191 INFO Processing source: 市场监管总局—反垄断通知公告 <https://www.samr.gov.cn/jzxts/tzgg/index.html>
+2026-12-08 07:51:51,235 INFO Source complete: 市场监管总局—反垄断通知公告, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:51:51,235 INFO Processing source: 中国政府网—最新政策 <https://www.gov.cn/zhengce/zuixin/>
+2026-12-08 07:51:53,398 INFO Source complete: 中国政府网—最新政策, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:51:53,398 INFO Processing source: 中国政府网—政策解读 <https://www.gov.cn/zhengce/jiedu/index.htm>
+2026-12-08 07:51:55,305 INFO Source complete: 中国政府网—政策解读, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:51:55,305 INFO Processing source: 国家粮食和物资储备局—政策发布 <https://www.lswz.gov.cn/html/zcfb/index.shtml>
+2026-12-08 07:52:17,311 WARNING Retrying (Retry(total=2, connect=2, read=3, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x72f1eb76a150>: Failed to establish a new connection: [Errno 101] Network is unreachable')': /robots.txt
+2026-12-08 07:52:39,332 WARNING Retrying (Retry(total=1, connect=1, read=3, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x72f1eb99a490>: Failed to establish a new connection: [Errno 101] Network is unreachable')': /robots.txt
+2026-12-08 07:53:03,338 WARNING Retrying (Retry(total=0, connect=0, read=3, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x72f1eb99a6d0>: Failed to establish a new connection: [Errno 101] Network is unreachable')': /robots.txt
+2026-12-08 07:53:23,357 WARNING robots.txt fetch failed for https://www.lswz.gov.cn: HTTPSConnectionPool(host='www.lswz.gov.cn', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x72f1eb99b2d0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-08 07:53:23,357 WARNING robots.txt unavailable (ConnectionError); strict check deferred: https://www.lswz.gov.cn/html/zcfb/index.shtml
+2026-12-08 07:53:23,357 INFO Source complete: 国家粮食和物资储备局—政策发布, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:53:23,357 INFO Processing source: 国家林业和草原局—林草政策 <https://www.forestry.gov.cn/zcgg.jhtml>
+2026-12-08 07:53:29,690 INFO Source complete: 国家林业和草原局—林草政策, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:53:29,691 INFO Processing source: 中国石油新闻中心—炼化新材料 <https://news.cnpc.com.cn/cnpcnews/lyhg/index.shtml>
+2026-12-08 07:53:42,135 INFO Source complete: 中国石油新闻中心—炼化新材料, new articles=3, refreshed=0, usable=3, status=healthy
+2026-12-08 07:53:42,136 INFO Processing source: IEEE Spectrum <https://spectrum.ieee.org/type/news/>
+2026-12-08 07:53:42,136 INFO Using configured RSS for IEEE Spectrum: https://spectrum.ieee.org/feeds/feed.rss
+2026-12-08 07:53:44,049 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/2026-ieee-genai-for-good (Mon, 07 Dec 2026 19:00:01 +0000)
+2026-12-08 07:53:44,050 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/robot-sounds (Sat, 05 Dec 2026 14:00:01 +0000)
+2026-12-08 07:53:44,050 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/anthropic-ipo-security (Fri, 04 Dec 2026 14:00:01 +0000)
+2026-12-08 07:53:44,050 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership (Thu, 03 Dec 2026 19:00:01 +0000)
+2026-12-08 07:53:44,050 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/ieee-president-note-december-2026 (Tue, 01 Dec 2026 19:00:01 +0000)
+2026-12-08 07:53:44,051 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/erector-set-inventor (Tue, 01 Dec 2026 15:00:01 +0000)
+2026-12-08 07:53:44,051 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/glenn-zorpette-retires (Tue, 01 Dec 2026 14:00:01 +0000)
+2026-12-08 07:53:44,051 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/hands-on-diy-2678501503 (Sun, 29 Nov 2026 14:00:01 +0000)
+2026-12-08 07:53:44,051 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/poetry-for-engineers-odysseus (Sat, 28 Nov 2026 14:00:01 +0000)
+2026-12-08 07:53:44,052 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai (Fri, 27 Nov 2026 14:00:01 +0000)
+2026-12-08 07:53:44,052 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl (Thu, 26 Nov 2026 14:00:02 +0000)
+2026-12-08 07:53:44,052 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo (Tue, 24 Nov 2026 19:00:01 +0000)
+2026-12-08 07:53:44,052 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/fighting-back-against-deep-fakes (Fri, 20 Nov 2026 14:00:03 +0000)
+2026-12-08 07:53:44,052 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/ai-tools-for-rural-communities (Thu, 19 Nov 2026 19:00:02 +0000)
+2026-12-08 07:53:44,053 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/ai-superintelligence-debate (Thu, 19 Nov 2026 12:00:03 +0000)
+2026-12-08 07:53:44,053 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/personal-branding-for-engineers (Wed, 18 Nov 2026 17:33:26 +0000)
+2026-12-08 07:53:44,053 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/ieee-ethics-ai-systems (Tue, 17 Nov 2026 19:00:03 +0000)
+2026-12-08 07:53:44,053 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/optical-computing-ai (Tue, 17 Nov 2026 14:00:03 +0000)
+2026-12-08 07:53:44,054 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/telesurgery-stroke (Mon, 16 Nov 2026 14:00:02 +0000)
+2026-12-08 07:53:44,054 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security (Mon, 16 Nov 2026 10:00:01 +0000)
+2026-12-08 07:53:44,054 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/microcredentials-trustworthy-ai (Fri, 13 Nov 2026 19:00:03 +0000)
+2026-12-08 07:53:44,054 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/innomotics-electric-motors-drive-systems (Wed, 11 Nov 2026 11:00:02 +0000)
+2026-12-08 07:53:44,054 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/speech-processing-pioneer-in-memoriam (Tue, 10 Nov 2026 19:00:02 +0000)
+2026-12-08 07:53:44,055 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/andrew-ng-data-centric-ai (Wed, 09 Feb 2022 15:31:12 +0000)
+2026-12-08 07:53:44,055 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/ai-chip-design-matlab (Tue, 08 Feb 2022 14:00:01 +0000)
+2026-12-08 07:53:44,055 INFO Skip non-target-date RSS entry: https://spectrum.ieee.org/2d-hbn-qubit (Mon, 07 Feb 2022 16:12:05 +0000)
+2026-12-08 07:53:44,055 INFO Source complete: IEEE Spectrum, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:53:44,055 INFO Processing source: 北京国际科技创新中心—人工智能热点 <https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/>
+2026-12-08 07:53:51,518 WARNING Fetch failed: https://www.ncsti.gov.cn/feed (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/feed)
+2026-12-08 07:53:53,332 WARNING Fetch failed: https://www.ncsti.gov.cn/rss (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/rss)
+2026-12-08 07:53:55,217 WARNING Fetch failed: https://www.ncsti.gov.cn/atom.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/atom.xml)
+2026-12-08 07:53:57,022 WARNING Fetch failed: https://www.ncsti.gov.cn/feed.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/feed.xml)
+2026-12-08 07:53:58,839 WARNING Fetch failed: https://www.ncsti.gov.cn/rss.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/rss.xml)
+2026-12-08 07:54:00,668 WARNING Fetch failed: https://www.ncsti.gov.cn/index.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/index.xml)
+2026-12-08 07:54:02,470 WARNING Fetch failed: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/feed (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/feed)
+2026-12-08 07:54:04,850 WARNING Fetch failed: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/rss (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/rss)
+2026-12-08 07:54:06,656 WARNING Fetch failed: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/atom.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/atom.xml)
+2026-12-08 07:54:08,455 WARNING Fetch failed: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/feed.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/feed.xml)
+2026-12-08 07:54:11,211 WARNING Fetch failed: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/rss.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/rss.xml)
+2026-12-08 07:54:13,040 WARNING Fetch failed: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/index.xml (404 Client Error: Not Found for url: https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/index.xml)
+2026-12-08 07:54:13,040 INFO No RSS discovered for https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/
+2026-12-08 07:54:29,670 INFO Source complete: 北京国际科技创新中心—人工智能热点, new articles=6, refreshed=0, usable=6, status=healthy
+2026-12-08 07:54:29,670 INFO Processing source: mtl.inew.cn—学术前沿 <https://mtl.inew.cn/academic-news/frontier?lang=zh>
+2026-12-08 07:54:33,616 INFO Source complete: mtl.inew.cn—学术前沿, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:54:33,616 INFO Processing source: 中国能源产业发展网—煤炭 <https://www.ccedia.com/news/10/>
+2026-12-08 07:54:59,155 INFO Source complete: 中国能源产业发展网—煤炭, new articles=4, refreshed=0, usable=4, status=healthy
+2026-12-08 07:54:59,155 INFO Processing source: 中国能源产业发展网—油气 <https://www.ccedia.com/news/7/>
+2026-12-08 07:56:10,882 INFO Source complete: 中国能源产业发展网—油气, new articles=13, refreshed=0, usable=13, status=healthy
+2026-12-08 07:56:10,882 INFO Processing source: 中国能源产业发展网—发电 <https://www.ccedia.com/news/5/>
+2026-12-08 07:56:40,250 INFO Source complete: 中国能源产业发展网—发电, new articles=5, refreshed=0, usable=5, status=healthy
+2026-12-08 07:56:40,251 INFO Processing source: 中国能源产业发展网—新能源 <https://www.ccedia.com/news/55/>
+2026-12-08 07:57:10,289 INFO Source complete: 中国能源产业发展网—新能源, new articles=5, refreshed=0, usable=5, status=healthy
+2026-12-08 07:57:10,289 INFO Processing source: 中国能源产业发展网—电网 <https://www.ccedia.com/news/53/>
+2026-12-08 07:57:14,745 INFO Source complete: 中国能源产业发展网—电网, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:57:14,746 INFO Processing source: 中国能源产业发展网—科技装备 <https://www.ccedia.com/news/2/>
+2026-12-08 07:58:09,337 INFO Source complete: 中国能源产业发展网—科技装备, new articles=10, refreshed=0, usable=10, status=healthy
+2026-12-08 07:58:09,337 INFO Processing source: 中国能源产业发展网—储能 <https://www.ccedia.com/news/34.html>
+2026-12-08 07:59:14,302 INFO Source complete: 中国能源产业发展网—储能, new articles=12, refreshed=0, usable=12, status=healthy
+2026-12-08 07:59:14,302 INFO Processing source: 中国能源产业发展网—氢能 <https://www.ccedia.com/news/35.html>
+2026-12-08 07:59:24,576 INFO Source complete: 中国能源产业发展网—氢能, new articles=1, refreshed=0, usable=1, status=healthy
+2026-12-08 07:59:24,576 INFO Processing source: 中国能源产业发展网—新能源汽车 <https://www.ccedia.com/news/95/>
+2026-12-08 07:59:29,102 INFO Source complete: 中国能源产业发展网—新能源汽车, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 07:59:29,102 INFO Processing source: 中国能源产业发展网—能源头条 <https://www.ccedia.com/news/11/>
+2026-12-08 08:00:30,733 INFO Source complete: 中国能源产业发展网—能源头条, new articles=9, refreshed=0, usable=9, status=healthy
+2026-12-08 08:00:30,733 INFO Processing source: PES—Wind Press Releases <https://pes.eu.com/press-releases/tag/wind>
+2026-12-08 08:00:59,862 INFO Source complete: PES—Wind Press Releases, new articles=2, refreshed=0, usable=2, status=healthy
+2026-12-08 08:00:59,863 INFO Processing source: RecyclingInside—Recycling & Waste News <https://recyclinginside.com/recycling-waste-news/>
+2026-12-08 08:00:59,940 WARNING robots.txt unavailable for https://recyclinginside.com: HTTP 403
+2026-12-08 08:01:01,463 WARNING Fetch failed: https://recyclinginside.com/recycling-waste-news/ (403 Client Error: Forbidden for url: https://recyclinginside.com/recycling-waste-news/)
+2026-12-08 08:01:01,463 WARNING TODO scraper needed for RecyclingInside—Recycling & Waste News: unable to identify article links from listing page. Please provide article-list CSS selectors or API details.
+2026-12-08 08:01:01,463 WARNING Source degraded: RecyclingInside—Recycling & Waste News (article fetch failures: HTTP 403)
+2026-12-08 08:01:01,463 INFO Source complete: RecyclingInside—Recycling & Waste News, new articles=0, refreshed=0, usable=0, status=zero
+2026-12-08 08:01:01,463 INFO Processing source: WindEurope—News <https://windeurope.org/news/>
+2026-12-08 08:01:03,788 INFO Source complete: WindEurope—News, new articles=0, refreshed=0, usable=0, status=idle
+2026-12-08 08:02:34,599 WARNING Industry classification batch invalid; retrying smaller batches: start=96 size=6 error=Z.AI JSON response has no results array
+2026-12-08 08:04:10,202 WARNING Industry classification batch invalid; retrying smaller batches: start=204 size=6 error=Z.AI JSON response has no results array
+2026-12-08 08:04:52,858 WARNING Industry classification batch invalid; retrying smaller batches: start=234 size=6 error=Z.AI JSON response article_id mismatch: missing=['1', '2', '3', '4', '5'], unexpected=[]
+2026-12-08 08:05:16,539 INFO Policy classification pass complete: selected=242 total=30730
+2026-12-08 08:08:34,981 WARNING Industry classification batch invalid; retrying smaller batches: start=144 size=6 error=Z.AI JSON response has no results array
+2026-12-08 08:08:55,319 WARNING Industry classification batch invalid; retrying smaller batches: start=156 size=6 error=Z.AI JSON response has no results array
+2026-12-08 08:10:37,383 INFO Industry classification pass complete: selected=213 total=30730 malformed=165
+2026-12-08 08:10:48,868 INFO Run complete. New articles: 242
+2026-12-08 08:10:48,868 INFO Run complete. Refreshed short articles: 0
+2026-12-08 08:10:48,868 INFO Channel health report: logs/channel-health.json
+2026-12-08 08:10:48,868 INFO Daily audit: status=warning, anomalies=34
+2026-12-08 08:10:48,868 WARNING Daily collection anomaly: 27/78 个活跃渠道当天为 0
+2026-12-08 08:10:48,868 INFO Skipped sources: [('Battery Council International', '备注包含“需邮箱订阅”'), ('中粉固态电池', '备注包含“公众号”'), ('起点钠电', '备注包含“公众号”'), ('能源学人', '备注包含“公众号”'), ('钙钛矿工厂', '备注包含“公众号”'), ('钙钛矿学习xx平台', '备注包含“公众号”'), ('风电世界', '链接为空'), ('全球风电网', '备注包含“无法访问”'), ('新能源网', '备注包含“无法访问”'), ('ESPLAZA长时储能网', '备注包含“公众号”'), ('地热能在线', '备注包含“公众号”'), ('中国新能源网-新闻', '备注包含“无法访问”'), ('X-MOL', '备注包含“需账号登录”')]
+2026-12-08 08:10:48,868 INFO Failed sources: []
+2026-12-08 08:10:48,869 INFO Degraded sources: [('electrive', '2 articles were not verified as full text (rss_excerpt_only)'), ('Supply Chain Digital', 'article fetch failures: Cloudflare access challenge (1)'), ('scitechdaily', '12 articles were not verified as full text (rss_excerpt_only)'), ('pv magazine C&I PV', '2 articles were not verified as full text (truncated_ending)'), ('H2 View', 'article fetch failures: Cloudflare access challenge (1)'), ('中国核电信息网-国内', 'article fetch failures: HTTP 404 (1)'), ('中国核电信息网-国际', 'article fetch failures: HTTP 404 (1)'), ('中国电力新闻网-新能源', 'no target-date articles were collected'), ('Renewables Now', 'article fetch failures: Cloudflare access challenge (1)'), ('中国能源网', 'no target-date articles were collected'), ('北极星储能网', 'no target-date articles were collected'), ('商务部—政策发布', 'article fetch failures: blocked by robots.txt'), ('RecyclingInside—Recycling & Waste News', 'article fetch failures: HTTP 403')]
