@@ -46,3 +46,12 @@ data/government_announcements/weekly/2026-W49_2026-11-28_2026-12-04/
 - 自然资源部原渠道保留。当主站失败或列表失效时，改读中国地质调查局政策文件中的自然资源部同站转载，核验 `ContentSource` 与 `PubDate`。这是部分覆盖，索引和文章记录保留 `listing_note`，监控不会用转载列表推断自然资源部当天无发文。转载仍只存标题、日期、链接，不下载被限制的附件。
 - robots 获取失败会显示具体 HTTP/连接错误，与明确 Disallow 分开记录。
 - 完整复测记录见 [MINISTRY_REVALIDATION_20261117.md](MINISTRY_REVALIDATION_20261117.md)。
+
+## 发改委、国资委政策补充
+
+[WeChat policy supplement](./.github/workflows/wechat-policy.yml) 每天北京时间 18:15 只读同步 [wechat-daily-news-csv 的 csv 目录](https://github.com/wodewoping-png/wechat-daily-news-csv/tree/main/csv)，回看截至昨天的 14 个自然日。上游尚未发布的 CSV 随后重试。手动运行可设 end_date 为窗口最后一天，例如 2026-12-13。
+
+- 识别发改委、国务院国资委官网政策栏目和政策标题；微信文章要求指定账号与政策标题同时匹配。仅提到部门名称的媒体报道、领导出席和会议动态不收录。
+- 按 publish_time 北京日期追加到有效日档，保留官网优先级。窗口内按规范化链接、同日按规范化标题去重。已归档的内容不会因上游删除或改稿而覆盖。
+- 国内政策清单.csv 的渠道后缀为“微信CSV补充”，沿用五级分类；正文来自 clean_text（csv_text），缺失时仅保留链接（link_only）。附件以官网归档为准。公告.json 的 listing_note 指向具体上游版本，upstream_account 记录账号。
+- 若官网日档尚未生成，等待日档补抓；必要时先手动运行 Government Announcements Archive，再以覆盖该发布日期和 CSV 文件日期的窗口重新同步。涉及已结束的周六至周五周期时，同时刷新周表和含正文附件的周档。

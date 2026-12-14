@@ -1,0 +1,58 @@
+name: WeChat policy supplement
+
+on:
+  schedule:
+    # 18:15 Beijing time, after the official archive and before Saturday reporting.
+    - cron: "15 10 * * *"
+  push:
+    branches: [main]
+    paths: ["src/wechat_policy.py", ".github/workflows/wechat-policy.yml"]
+  workflow_dispatch:
+    inputs:
+      end_date:
+        description: "最后一个已结束的北京时间日期（YYYY-MM-DD，默认昨天），回看14天"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: policy-daily-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  supplement:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p 'test_wechat_policy.py'
+      - name: Fetch public CSV snapshot
+        run: |
+          git clone --depth=1 --filter=blob:none --no-checkout --branch main \
+            https://github.com/wodewoping-png/wechat-daily-news-csv.git "$RUNNER_TEMP/wechat-csv"
+      - name: Merge policy supplements and refresh affected weeks
+        env:
+          END_DATE: ${{ inputs.end_date }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          ZAI_MODEL: ${{ vars.ZAI_MODEL || 'glm-5.2' }}
+          ZAI_API_URL: ${{ vars.ZAI_API_URL || 'https://open.bigmodel.cn/api/anthropic' }}
+        run: python -m src.wechat_policy "$RUNNER_TEMP/wechat-csv"
+      - name: Save updated policy archives
+        run: |
+          git add -A data/government_announcements
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: supplement policy archives from daily CSVs"
+          git pull --rebase origin main
+          git push origin HEAD:main
