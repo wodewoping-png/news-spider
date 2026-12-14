@@ -1,3 +1,5 @@
+from contextlib import redirect_stdout
+from io import StringIO
 import csv
 import json
 import tempfile
@@ -21,7 +23,7 @@ class SupplementTest(unittest.TestCase):
         self.assertIn("国家发展改革委", channel(dict(row, account_name="发改委_文件库")))
 
     def test_late_arrival_and_replay(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()) as output:
             root = Path(tmp)
             day = date(2026, 12, 4)
             src = root / "2026-12-05.csv"
@@ -34,6 +36,7 @@ class SupplementTest(unittest.TestCase):
             self.assertEqual(len(rows), 3)
             self.assertFalse(sync(root, [day], rows, None))
             folder = root / str(day)
+            self.assertIn('官网日档不完整', output.getvalue())
             self.assertFalse(folder.exists())
             folder.mkdir()
             index = folder / "索引.json"
