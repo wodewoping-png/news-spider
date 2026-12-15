@@ -296,3 +296,14 @@ SCRAPER_REGISTRY = {
 - `the information`
 - `MIT Technology Review`
 - `Informationsdienst Wissenschaft-idw`
+
+
+### 普通新闻周报：抓取日与发布日期
+
+`data/articles-YYYY-MM-DD.csv` 保持按抓取文件日期归档。周报
+`data/weekly/articles_week_YYYY-Www_起始日_结束日.csv` 按北京时间的发布日期汇总（周六至周五），
+读取同范围及周五次日的抓取文件，先按发布日期筛选再去重。周报保留
+`published_at_original` 以供追溯；无法识别的日期不冒充为抓取日，单列到清单。
+
+同名 JSON 记录逐日条数、待到文件及 CSV 的 SHA-256。缺文件时仅更新 `pending` 清单，
+不以不完整结果覆盖现有 CSV；周日自动补查一次。周报明细不依赖模型。

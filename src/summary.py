@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import argparse
 import calendar
+import hashlib
+import json
 import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -72,12 +74,14 @@ def _empty_articles() -> pd.DataFrame:
     return pd.DataFrame(columns=list(SUMMARY_FIELDNAMES) + ["summary_date"])
 
 
-def _read_daily_csv(path: Path, file_date: date) -> pd.DataFrame:
+def _read_daily_csv(path: Path, file_date: date, *, require_publication: bool = False) -> pd.DataFrame:
     try:
         df = pd.read_csv(path, keep_default_na=False, encoding="utf-8-sig")
     except UnicodeDecodeError:
         df = pd.read_csv(path, keep_default_na=False, encoding="utf-8")
 
+    if require_publication and not {"title", "published_at", "url"}.issubset(df.columns):
+        raise ValueError(f"Invalid weekly capture CSV header: {path.name}")
     for column in SUMMARY_FIELDNAMES:
         if column not in df.columns:
             df[column] = ""
@@ -106,7 +110,21 @@ def load_articles_between(data_dir: Path, start: date, end: date) -> tuple[pd.Da
     return articles, files
 
 
-def normalize_articles(df: pd.DataFrame, start: date, end: date) -> pd.DataFrame:
+def publication_day(value: str, timezone_name: str = DEFAULT_TIMEZONE) -> date | None:
+    """Keep local/date-only values as supplied and convert offset-aware timestamps."""
+    try:
+        timestamp = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if timestamp.tzinfo is not None:
+        timestamp = timestamp.astimezone(ZoneInfo(timezone_name))
+    return timestamp.date()
+
+
+def normalize_articles(
+    df: pd.DataFrame, start: date, end: date, *, publication_only: bool = False,
+    timezone_name: str = DEFAULT_TIMEZONE,
+) -> pd.DataFrame:
     if df.empty:
         return _empty_articles()
 
@@ -116,11 +134,17 @@ def normalize_articles(df: pd.DataFrame, start: date, end: date) -> pd.DataFrame
             normalized[column] = ""
         normalized[column] = normalized[column].fillna("").astype(str).str.strip()
 
-    published = pd.to_datetime(normalized["published_at"], errors="coerce")
-    normalized["summary_date"] = published.dt.date.where(
-        published.notna(),
-        normalized["summary_date"],
-    )
+    if publication_only:
+        normalized["summary_date"] = normalized["published_at"].map(
+            lambda value: publication_day(value, timezone_name)
+        )
+        normalized = normalized[normalized["summary_date"].notna()].copy()
+    else:
+        published = pd.to_datetime(normalized["published_at"], errors="coerce")
+        normalized["summary_date"] = published.dt.date.where(
+            published.notna(),
+            normalized["summary_date"],
+        )
     normalized = normalized[
         (normalized["summary_date"] >= start) & (normalized["summary_date"] <= end)
     ].copy()
@@ -217,19 +241,76 @@ def summarize_by_category(articles: pd.DataFrame) -> pd.DataFrame:
     return grouped.sort_values(["count", "category"], ascending=[False, True], kind="stable")
 
 
+def weekly_output_path(output_dir: Path, start: date, end: date) -> Path:
+    iso = end.isocalendar()
+    return output_dir / f"articles_week_{iso.year}-W{iso.week:02d}_{start}_{end}.csv"
+
+
+def weekly_evidence_complete(path: Path) -> bool:
+    try:
+        manifest = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
+        return (
+            manifest.get("schema_version") == 1
+            and manifest.get("status") == "complete"
+            and manifest.get("csv_sha256") == hashlib.sha256(path.read_bytes()).hexdigest()
+        )
+    except (OSError, ValueError, AttributeError):
+        return False
+
+
 def write_weekly_csv(
     data_dir: Path,
     output_dir: Path,
     start: date,
     end: date,
+    timezone_name: str = DEFAULT_TIMEZONE,
 ) -> Path:
-    articles, files = load_articles_between(data_dir, start, end)
+    # Date-named daily captures are the raw archive, not the publication window.
+    # The next day's capture can contain the final Friday's publications.
+    frames = []
+    missing = []
+    for day in iter_dates(start, end + timedelta(days=1)):
+        path = daily_csv_path(data_dir, day)
+        if not path.is_file():
+            missing.append(path.name)
+            continue
+        frames.append(_read_daily_csv(path, day, require_publication=True))
+    raw = pd.concat(frames, ignore_index=True) if frames else _empty_articles()
+    articles = normalize_articles(raw, start, end, publication_only=True, timezone_name=timezone_name)
+    unattributed = int(raw["published_at"].map(lambda value: publication_day(str(value), timezone_name)).isna().sum())
+
     output_dir.mkdir(parents=True, exist_ok=True)
-    iso = end.isocalendar()
-    output_path = output_dir / f"articles_week_{iso.year}-W{iso.week:02d}_{start}_{end}.csv"
-    detail_for_export(articles).to_csv(output_path, index=False, encoding="utf-8-sig")
-    print(f"[weekly] Window: {start} to {end}")
-    print(f"[weekly] Read {len(files)} daily file(s), wrote {len(articles)} record(s): {output_path}")
+    output_path = weekly_output_path(output_dir, start, end)
+    counts = articles["summary_date"].value_counts()
+    manifest = {
+        "schema_version": 1,
+        "basis": "publication_date",
+        "timezone": timezone_name,
+        "start": start.isoformat(),
+        "end": end.isoformat(),
+        "status": "pending" if missing else "complete",
+        "missing_capture_files": missing,
+        "pending_publication_dates": [
+            day.isoformat() for day in iter_dates(start, end)
+            if any(daily_csv_path(data_dir, candidate).name in missing
+                   for candidate in (day, day + timedelta(days=1)))
+        ],
+        "unattributed_rows": unattributed,
+        "counts_by_publication_date": {day.isoformat(): int(counts.get(day, 0)) for day in iter_dates(start, end)},
+        "row_count": len(articles),
+        "csv_sha256": None,
+    }
+    if not missing:
+        detail = detail_for_export(articles)
+        detail["published_at_original"] = articles["published_at"]
+        detail.to_csv(output_path, index=False, encoding="utf-8-sig")
+        manifest["csv_sha256"] = hashlib.sha256(output_path.read_bytes()).hexdigest()
+    else:
+        print(f"::warning::Weekly news evidence pending missing capture files: {', '.join(missing)}")
+    output_path.with_suffix(".json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"[weekly] {start} to {end}: {manifest['status']}; {len(articles)} observed publication-window rows")
     return output_path
 
 
@@ -309,6 +390,7 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     weekly.add_argument("--start-date", help="Custom window start date, YYYY-MM-DD.")
     weekly.add_argument("--end-date", help="Custom window end date, YYYY-MM-DD.")
     weekly.add_argument("--timezone", default=DEFAULT_TIMEZONE)
+    weekly.add_argument("--if-incomplete", action="store_true", help="Retry only if weekly evidence is missing or pending.")
 
     monthly = subparsers.add_parser("monthly", help="Build a monthly Excel summary.")
     monthly.add_argument("--data-dir", type=Path, default=Path("data"))
@@ -340,7 +422,10 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     if args.command == "weekly":
         start, end = weekly_bounds_from_args(args)
-        write_weekly_csv(args.data_dir, args.output_dir, start, end)
+        if args.if_incomplete and weekly_evidence_complete(weekly_output_path(args.output_dir, start, end)):
+            print(f"[weekly] Complete publication evidence already exists for {start} .. {end}")
+        else:
+            write_weekly_csv(args.data_dir, args.output_dir, start, end, args.timezone)
         return 0
 
     if args.command == "monthly":
