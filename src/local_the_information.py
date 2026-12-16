@@ -15,6 +15,7 @@ from .content_quality import PUBLIC_RSS_SUMMARY_POLICY, is_usable_article
 from .date_utils import DEFAULT_TIMEZONE, article_date
 from .industry_classifier import ZAIIndustryClassifier, classify_jsonl
 from .notifications import NotificationError, send_dingtalk
+from .raw_news import export_raw
 from .storage import export_csv, upsert_jsonl
 
 
@@ -234,6 +235,7 @@ def ingest_capture(
         fragment_path, manifest_path, target_date
     )
     added, refreshed = upsert_jsonl(output_path, records)
+    export_raw(output_path)
     classified = 0
     if classify:
         classifier = ZAIIndustryClassifier.from_environment()

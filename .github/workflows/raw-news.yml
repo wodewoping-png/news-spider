@@ -1,0 +1,38 @@
+name: Rebuild unclassified news
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/raw_news.py', 'tests/test_archive_tables.py', '.github/workflows/raw-news.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-spider-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install python-dateutil lxml
+      - run: python -m unittest discover -s tests -p 'test_archive_tables.py'
+      - run: python -m src.raw_news
+      - name: Save unclassified catalogue and monthly content
+        run: |
+          git add -A data/raw
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: rebuild unclassified news catalogue and monthly text"
+          git pull --rebase origin main
+          git push origin HEAD:main

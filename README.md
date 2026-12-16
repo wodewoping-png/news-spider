@@ -6,6 +6,12 @@
 
 `sources.xlsx` 已合并 `else/news-search-main` 和 `sources II.xlsx` 中的网页渠道，并加入通过人工审核的部委通知公告渠道。因公众号、无法访问、需订阅、需账号登录或空链接而标记的来源仍默认跳过。
 
+## 未分类新闻与标准动态
+
+- [未分类新闻总表](data/raw/未分类新闻总表.csv)覆盖当前和历史新闻日志。日抓取、补抓和本地导入在AI分类前同步写入，全量收录，包括后续分类失败的新闻。按规范化链接去重，沿用正文质量优先规则。
+- 总表中的 `content_file` 指向 [raw下的月度正文](data/raw/monthly/)，用 `url` 对应原文。同一篇新闻只保存一次正文。按北京时间的发布日期分月；日期缺失时依次尝试链接中的日期、抓取日期和 undated。可通过“Rebuild unclassified news”手动重建。
+- [国家标准总表](data/standards/标准动态.csv)每日抓取后按发布日期同步生成[月表](data/standards/monthly/)及[周表](data/standards/weekly/)。每周六至周五，以周五的ISO年和周编号命名，文件名附起止日期。只为有标准发布的周期建表。历史更正同步回填，保留首次记录日期。
+
 ## 采集字段
 
 每篇新闻保存到 `data/articles.jsonl`，并同步导出带名义运行日期的 CSV，例如 `data/articles-2026-05-27.csv`。每次运行还会生成 `logs/channel-health.json`，记录各渠道的候选数、新增数、正文可用数和健康状态：

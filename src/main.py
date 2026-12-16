@@ -50,6 +50,7 @@ from .rss_discovery import (
     fetch_feedly_stream_entries,
 )
 from .scrapers import get_scraper_class
+from .raw_news import export_raw
 from .storage import (
     canonicalize_url,
     export_csv,
@@ -1007,6 +1008,7 @@ def main() -> int:
             status,
         )
 
+    export_raw(args.output)
     if policy_classifier:
         policy_result = classify_jsonl(
             policy_classifier, args.output, target_date=target_date,
