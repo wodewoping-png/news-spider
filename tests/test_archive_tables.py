@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.raw_news import export_raw, MASTER
+from src.raw_news import export_raw
 from src.standards import save
 
 
@@ -46,15 +46,40 @@ class ArchiveTablesTest(unittest.TestCase):
             other = {"url": "https://example.com/b", "title": "b", "crawled_at": "2026-11-05",
                      "policy_classification_status": "error"}
             journal.write_text("".join(json.dumps(r) + "\n" for r in [recent, other]))
-            self.assertEqual(export_raw(journal), 2)
             raw = root / "raw"
-            summary = read(raw / MASTER)
-            self.assertEqual(len(summary), 2)
-            self.assertEqual(summary[0]["content_file"], "monthly/articles-2026-12.csv")
-            self.assertEqual(summary[1]["published_at"], "")
-            detail = read(raw / summary[0]["content_file"])
-            self.assertEqual(detail[0]["content"], recent["content"])
-            for record in [summary[0], detail[0]]:
-                self.assertFalse(any(k.startswith(("industry_", "policy_")) for k in record))
+            (raw / "monthly").mkdir(parents=True)
+            master = raw / "未分类新闻总表.csv"
+            master.write_text("url\nhttps://example.com/a\nhttps://example.com/b\n")
+            (raw / "monthly/articles-2026-11.csv").write_text("url\nhttps://example.com/b\n")
             self.assertEqual(export_raw(journal), 2)
-            self.assertEqual(read(raw / MASTER), summary)
+            self.assertEqual(sorted(p.name for p in raw.iterdir()),
+                             ["articles-2026-11-05.csv", "articles-2026-12-01.csv"])
+            first = read(raw / "articles-2026-11-05.csv")
+            second = read(raw / "articles-2026-12-01.csv")
+            self.assertEqual(first[0]["published_at"], "")
+            self.assertEqual(second[0]["content"], recent["content"])
+            self.assertEqual(int(second[0]["content_chars"]), len(recent["content"]))
+            for record in first + second:
+                self.assertFalse(any(k.startswith(("industry_", "policy_")) for k in record))
+                self.assertNotIn("content_file", record)
+            self.assertEqual(export_raw(journal), 2)
+            self.assertEqual(read(raw / "articles-2026-12-01.csv"), second)
+
+            # A date correction must move the entry, not leave it in both days.
+            other.update(published_at="2026-12-01")
+            journal.write_text("".join(json.dumps(r) + "\n" for r in [recent, other]))
+            self.assertEqual(export_raw(journal), 2)
+            self.assertFalse((raw / "articles-2026-11-05.csv").exists())
+            self.assertEqual(len(read(raw / "articles-2026-12-01.csv")), 2)
+
+    def test_partial_journal_keeps_legacy_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "raw").mkdir()
+            master = root / "raw/未分类新闻总表.csv"
+            master.write_text("url\nhttps://example.com/missing\n")
+            journal = root / "articles.jsonl"
+            journal.write_text(json.dumps({"url": "https://example.com/a", "published_at": "2026-12-15"}))
+            with self.assertRaisesRegex(ValueError, "未覆盖"):
+                export_raw(journal)
+            self.assertEqual(list(master.parent.iterdir()), [master])
