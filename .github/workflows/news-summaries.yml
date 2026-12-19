@@ -6,6 +6,7 @@ on:
     paths: ['src/reporting_week.py']
   schedule:
     - cron: "0 12 * * 6"
+    - cron: "10 1 * * 0" # Retry a missing or pending Saturday report.
     - cron: "0 17 1 * *"
   workflow_dispatch:
     inputs:
@@ -40,7 +41,8 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' &&
       (github.event.inputs.task == 'weekly' || github.event.inputs.task == 'all') ||
-      github.event.schedule == '0 12 * * 6' || github.event_name == 'push'
+      github.event.schedule == '0 12 * * 6' ||
+      github.event.schedule == '10 1 * * 0' || github.event_name == 'push'
     env:
       PYTHONUTF8: "1"
 
@@ -65,6 +67,8 @@ jobs:
         run: |
           if [ -n "${{ github.event.inputs.week }}" ]; then
             python weekly_aggregate.py --week "${{ github.event.inputs.week }}"
+          elif [ "${{ github.event.schedule }}" = "10 1 * * 0" ]; then
+            python weekly_aggregate.py --if-incomplete
           else
             python weekly_aggregate.py
           fi
