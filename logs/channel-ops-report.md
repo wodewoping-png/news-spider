@@ -1,68 +1,68 @@
 # 渠道运维总览
 
-- 生成时间：2026-12-25T10:43:29.168306+08:00
+- 生成时间：2026-12-26T10:32:44.995522+08:00
 - 渠道数：92
-- 健康/正常空闲：53
-- 异常渠道：25
-- 待处理缺口：1444
+- 健康/正常空闲：50
+- 异常渠道：28
+- 待处理缺口：1472
 
 ## 需要处理的渠道
 
 | 渠道 | 最近目标日期 | 状态 | 正文中位字符 | 不完整正文 | 短正文 | 连续异常 | 待补日期数 | 原因 | 下一步 |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| 4C Offshore | 2026-12-24 | healthy | 1324 | 0 | 0 | 0 | 7 | - | repair_then_confirm |
-| Batteries News | 2026-12-24 | idle | 0 | 0 | 0 | 0 | 28 | all observed candidates were published outside the target date (2026-11-21 to 2026-12-15) | repair_then_confirm |
-| Data Center Knowledge | 2026-12-24 | healthy | 11020 | 0 | 0 | 0 | 4 | - | repair_then_confirm |
-| Electrek | 2026-12-24 | healthy | 7537 | 0 | 0 | 0 | 6 | - | repair_then_confirm |
-| electrive | 2026-12-24 | idle | 0 | 0 | 0 | 0 | 32 | all observed candidates were published outside the target date (2026-12-01 to 2026-12-23) | repair_then_reconfirm |
-| EnergyTrend储能 | 2026-12-24 | idle | 0 | 0 | 0 | 0 | 8 | all observed candidates were published outside the target date (2026-12-11 to 2026-12-22) | repair_then_confirm |
-| H2 View | 2026-12-24 | zero | 0 | 0 | 0 | 4 | 87 | article fetch failures: Cloudflare access challenge (1) | repair_then_reconfirm |
-| Informationsdienst Wissenschaft-idw | 2026-12-24 | zero | 0 | 0 | 0 | 1 | 19 | no target-date articles were collected | repair_then_reconfirm |
-| INSIDEEVs | 2026-12-24 | healthy | 3395 | 0 | 0 | 0 | 1 | - | repair_then_confirm |
-| interesting engineering | 2026-12-24 | healthy | 3425 | 0 | 0 | 0 | 27 | - | repair_then_reconfirm |
-| IT之家 | 2026-12-24 | healthy | 1039 | 0 | 4 | 0 | 4 | - | repair_then_reconfirm |
-| MIT Technology Review | 2026-12-24 | healthy | 16668 | 0 | 0 | 0 | 17 | - | repair_then_reconfirm |
-| mtl.inew.cn—学术前沿 | 2026-12-24 | idle | 0 | 0 | 0 | 0 | 6 | all observed candidates were published outside the target date (2025-05-15 to 2026-10-29) | repair_then_confirm |
-| NE时代 | 2026-12-24 | healthy | 3179 | 0 | 0 | 0 | 27 | - | repair_then_confirm |
-| perovskite-info | 2026-12-24 | healthy | 3506 | 0 | 0 | 0 | 16 | - | repair_then_reconfirm |
-| pv magazine | 2026-12-24 | healthy | 3181 | 0 | 0 | 0 | 7 | - | repair_then_reconfirm |
-| pv magazine C&I PV | 2026-12-24 | zero | 0 | 0 | 0 | 4 | 65 | no target-date articles were collected | repair_then_reconfirm |
-| RecyclingInside—Recycling & Waste News | 2026-12-24 | zero | 0 | 0 | 0 | 29 | 29 | article fetch failures: HTTP 403 | repair_then_confirm |
-| Renewables Now | 2026-12-24 | zero | 0 | 0 | 0 | 4 | 79 | article fetch failures: Cloudflare access challenge (1) | repair_then_reconfirm |
-| scitechdaily | 2026-12-24 | degraded | 392 | 6 | 6 | 39 | 41 | 6 articles were not verified as full text (rss_excerpt_only) | repair_then_reconfirm |
-| Supply Chain Digital | 2026-12-24 | zero | 0 | 0 | 0 | 39 | 44 | article fetch failures: Cloudflare access challenge (1) | repair_then_confirm |
-| the information | 2026-12-24 | healthy | 6260 | 0 | 0 | 0 | 10 | - | repair_then_confirm |
-| 中国政府网—政策解读 | 2026-12-24 | idle | 0 | 0 | 0 | 0 | 19 | all observed candidates were published outside the target date (2026-07-03 to 2026-12-22) | repair_then_confirm |
-| 中国政府网—最新政策 | 2026-12-24 | healthy | 2216 | 0 | 0 | 0 | 11 | - | repair_then_confirm |
-| 中国核电信息网-国内 | 2026-12-24 | zero | 0 | 0 | 0 | 66 | 70 | article fetch failures: HTTP 404 (1) | repair_then_reconfirm |
-| 中国核电信息网-国际 | 2026-12-24 | zero | 0 | 0 | 0 | 66 | 69 | article fetch failures: HTTP 404 (1) | repair_then_reconfirm |
-| 中国电力新闻网-新能源 | 2026-12-24 | zero | 0 | 0 | 0 | 4 | 45 | article fetch failures: ConnectionError (1) | repair_then_confirm |
-| 中国电力新闻网-科技 | 2026-12-24 | zero | 0 | 0 | 0 | 4 | 54 | article fetch failures: ConnectionError (1) | repair_then_reconfirm |
-| 中国能源产业发展网—储能 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 11 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—发电 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 11 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—新能源 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 9 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—新能源汽车 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 9 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—氢能 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—油气 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—煤炭 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 9 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—电网 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 9 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—科技装备 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 9 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源产业发展网—能源头条 | 2026-12-24 | zero | 0 | 0 | 0 | 2 | 9 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
-| 中国能源网 | 2026-12-24 | healthy | 1644 | 0 | 1 | 0 | 38 | - | repair_then_confirm |
-| 光伏测试网 | 2026-12-24 | idle | 0 | 0 | 0 | 0 | 36 | all observed candidates were published outside the target date (2026-12-03 to 2026-12-21) | repair_then_confirm |
-| 北京国际科技创新中心—人工智能热点 | 2026-12-24 | healthy | 919 | 0 | 0 | 0 | 1 | - | repair_then_confirm |
-| 北极星储能网 | 2026-12-24 | zero | 0 | 0 | 0 | 88 | 128 | no target-date articles were collected | repair_then_reconfirm |
-| 商务部—政策发布 | 2026-12-24 | zero | 0 | 0 | 0 | 4 | 27 | article fetch failures: blocked by robots.txt | repair_then_confirm |
-| 国际太阳能光伏网 | 2026-12-24 | healthy | 1288 | 0 | 0 | 0 | 8 | - | repair_then_confirm |
-| 国际能源网 | 2026-12-24 | zero | 0 | 0 | 0 | 3 | 90 | no target-date articles were collected | repair_then_confirm |
-| 少数派 | 2026-12-24 | healthy | 8059 | 0 | 0 | 0 | 17 | - | repair_then_confirm |
-| 我爱电车网 | 2026-12-24 | healthy | 446 | 0 | 1 | 0 | 26 | - | repair_then_reconfirm |
-| 新华网科技 | 2026-12-24 | healthy | 1252 | 0 | 0 | 0 | 1 | - | repair_then_confirm |
-| 电池网 | 2026-12-24 | healthy | 551 | 0 | 1 | 0 | 78 | - | repair_then_reconfirm |
-| 科学网新闻 | 2026-12-24 | healthy | 1063 | 0 | 0 | 0 | 15 | - | repair_then_reconfirm |
-| 索比光伏 | 2026-12-24 | healthy | 527 | 0 | 3 | 0 | 3 | - | repair_then_reconfirm |
-| 索比光伏-综合新闻 | 2026-12-24 | healthy | 590 | 0 | 3 | 0 | 1 | - | repair_then_confirm |
-| 自然资源部—通知公告 | 2026-12-24 | degraded | 0 | 2 | 2 | 1 | 47 | 2 articles were not verified as full text (empty_content) | repair_then_reconfirm |
+| 4C Offshore | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 7 | all observed candidates were published outside the target date (2026-12-23 to 2026-12-24) | repair_then_confirm |
+| Batteries News | 2026-12-25 | zero | 0 | 0 | 0 | 1 | 29 | no target-date articles were collected | repair_then_confirm |
+| Data Center Knowledge | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 4 | all observed candidates were published outside the target date (2026-08-25 to 2026-12-24) | repair_then_confirm |
+| Electrek | 2026-12-25 | healthy | 2405 | 0 | 0 | 0 | 6 | - | repair_then_confirm |
+| electrive | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 32 | all observed candidates were published outside the target date (2026-12-01 to 2026-12-23) | repair_then_reconfirm |
+| EnergyTrend储能 | 2026-12-25 | healthy | 1455 | 0 | 0 | 0 | 8 | - | repair_then_confirm |
+| H2 View | 2026-12-25 | zero | 0 | 0 | 0 | 5 | 88 | article fetch failures: Cloudflare access challenge (1) | repair_then_reconfirm |
+| Informationsdienst Wissenschaft-idw | 2026-12-25 | zero | 0 | 0 | 0 | 2 | 20 | article fetch failures: ConnectTimeout (1) | repair_then_reconfirm |
+| INSIDEEVs | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 1 | all observed candidates were published outside the target date (2026-12-21 to 2026-12-24) | repair_then_confirm |
+| interesting engineering | 2026-12-25 | healthy | 3370 | 0 | 0 | 0 | 27 | - | repair_then_reconfirm |
+| IT之家 | 2026-12-25 | healthy | 769 | 0 | 4 | 0 | 4 | - | repair_then_reconfirm |
+| MIT Technology Review | 2026-12-25 | healthy | 3525 | 0 | 0 | 0 | 17 | - | repair_then_reconfirm |
+| mtl.inew.cn—学术前沿 | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 6 | all observed candidates were published outside the target date (2025-05-15 to 2026-10-29) | repair_then_confirm |
+| NE时代 | 2026-12-25 | healthy | 7425 | 0 | 0 | 0 | 27 | - | repair_then_confirm |
+| perovskite-info | 2026-12-25 | zero | 0 | 0 | 0 | 1 | 17 | no target-date articles were collected | repair_then_reconfirm |
+| pv magazine | 2026-12-25 | healthy | 4818 | 0 | 0 | 0 | 7 | - | repair_then_reconfirm |
+| pv magazine C&I PV | 2026-12-25 | zero | 0 | 0 | 0 | 5 | 66 | no target-date articles were collected | repair_then_reconfirm |
+| RecyclingInside—Recycling & Waste News | 2026-12-25 | zero | 0 | 0 | 0 | 30 | 30 | article fetch failures: HTTP 403 | repair_then_confirm |
+| Renewables Now | 2026-12-25 | zero | 0 | 0 | 0 | 5 | 80 | article fetch failures: Cloudflare access challenge (1) | repair_then_reconfirm |
+| scitechdaily | 2026-12-25 | degraded | 383 | 4 | 4 | 40 | 42 | 4 articles were not verified as full text (rss_excerpt_only) | repair_then_reconfirm |
+| Supply Chain Digital | 2026-12-25 | zero | 0 | 0 | 0 | 40 | 45 | article fetch failures: Cloudflare access challenge (1) | repair_then_confirm |
+| the information | 2026-12-25 | healthy | 4999 | 0 | 0 | 0 | 10 | - | repair_then_confirm |
+| 中国政府网—政策解读 | 2026-12-25 | degraded | 0 | 1 | 1 | 1 | 20 | 1 articles were not verified as full text (empty_content) | repair_then_confirm |
+| 中国政府网—最新政策 | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 11 | all observed candidates were published outside the target date (2026-06-30 to 2026-12-24) | repair_then_confirm |
+| 中国核电信息网-国内 | 2026-12-25 | zero | 0 | 0 | 0 | 67 | 71 | article fetch failures: HTTP 404 (1) | repair_then_reconfirm |
+| 中国核电信息网-国际 | 2026-12-25 | zero | 0 | 0 | 0 | 67 | 70 | article fetch failures: HTTP 404 (1) | repair_then_reconfirm |
+| 中国电力新闻网-新能源 | 2026-12-25 | zero | 0 | 0 | 0 | 5 | 46 | article fetch failures: ConnectionError (1) | repair_then_confirm |
+| 中国电力新闻网-科技 | 2026-12-25 | zero | 0 | 0 | 0 | 5 | 55 | article fetch failures: ConnectionError (1) | repair_then_reconfirm |
+| 中国能源产业发展网—储能 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 12 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—发电 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 12 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—新能源 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—新能源汽车 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—氢能 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 11 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—油气 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 11 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—煤炭 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—电网 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—科技装备 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源产业发展网—能源头条 | 2026-12-25 | zero | 0 | 0 | 0 | 3 | 10 | article fetch failures: HTTP 430 (CCEDIA WAF; paused for this run) (1) | repair_then_confirm |
+| 中国能源网 | 2026-12-25 | healthy | 859 | 0 | 1 | 0 | 38 | - | repair_then_confirm |
+| 光伏测试网 | 2026-12-25 | healthy | 1130 | 0 | 1 | 0 | 36 | - | repair_then_confirm |
+| 北京国际科技创新中心—人工智能热点 | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 1 | all observed candidates were published outside the target date (2026-12-16 to 2026-12-24) | repair_then_confirm |
+| 北极星储能网 | 2026-12-25 | zero | 0 | 0 | 0 | 89 | 129 | no target-date articles were collected | repair_then_reconfirm |
+| 商务部—政策发布 | 2026-12-25 | zero | 0 | 0 | 0 | 5 | 28 | article fetch failures: blocked by robots.txt | repair_then_confirm |
+| 国际太阳能光伏网 | 2026-12-25 | healthy | 960 | 0 | 0 | 0 | 8 | - | repair_then_confirm |
+| 国际能源网 | 2026-12-25 | zero | 0 | 0 | 0 | 4 | 91 | no target-date articles were collected | repair_then_confirm |
+| 少数派 | 2026-12-25 | healthy | 7692 | 0 | 0 | 0 | 17 | - | repair_then_confirm |
+| 我爱电车网 | 2026-12-25 | healthy | 387 | 0 | 4 | 0 | 26 | - | repair_then_reconfirm |
+| 新华网科技 | 2026-12-25 | healthy | 703 | 0 | 3 | 0 | 1 | - | repair_then_confirm |
+| 电池网 | 2026-12-25 | zero | 0 | 0 | 0 | 1 | 79 | no target-date articles were collected | repair_then_reconfirm |
+| 科学网新闻 | 2026-12-25 | healthy | 957 | 0 | 0 | 0 | 15 | - | repair_then_reconfirm |
+| 索比光伏 | 2026-12-25 | healthy | 1359 | 0 | 2 | 0 | 3 | - | repair_then_reconfirm |
+| 索比光伏-综合新闻 | 2026-12-25 | healthy | 3020 | 0 | 2 | 0 | 1 | - | repair_then_confirm |
+| 自然资源部—通知公告 | 2026-12-25 | idle | 0 | 0 | 0 | 0 | 47 | all observed candidates were published outside the target date (2025-02-06 to 2026-11-20) | repair_then_reconfirm |
 
 ## 运维闭环
 
