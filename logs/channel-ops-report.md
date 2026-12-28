@@ -1,6 +1,6 @@
 # 渠道运维总览
 
-- 生成时间：2026-12-28T10:31:35.929091+08:00
+- 生成时间：2026-12-28T18:15:27.925975+08:00
 - 渠道数：92
 - 健康/正常空闲：69
 - 异常渠道：9
@@ -31,7 +31,7 @@
 | Renewables Now | 2026-12-27 | idle | 0 | 0 | 0 | 0 | 80 | no target-date articles were expected for this source schedule | repair_then_reconfirm |
 | scitechdaily | 2026-12-27 | degraded | 377 | 8 | 8 | 42 | 44 | 8 articles were not verified as full text (rss_excerpt_only) | repair_then_reconfirm |
 | Supply Chain Digital | 2026-12-27 | zero | 0 | 0 | 0 | 42 | 47 | article fetch failures: Cloudflare access challenge (1) | repair_then_confirm |
-| the information | 2026-12-27 | idle | 0 | 0 | 0 | 0 | 10 | all observed candidates were published outside the target date (2026-12-23 to 2026-12-28) | repair_then_confirm |
+| the information | 2026-12-27 | idle | 0 | 0 | 0 | 0 | 10 | local feed had no target-date entries | repair_then_confirm |
 | 中国政府网—政策解读 | 2026-12-27 | idle | 0 | 0 | 0 | 0 | 20 | all observed candidates were published outside the target date (2026-07-04 to 2026-12-25) | repair_then_confirm |
 | 中国政府网—最新政策 | 2026-12-27 | idle | 0 | 0 | 0 | 0 | 11 | all observed candidates were published outside the target date (2026-06-30 to 2026-12-24) | repair_then_confirm |
 | 中国核电信息网-国内 | 2026-12-27 | zero | 0 | 0 | 0 | 69 | 73 | article fetch failures: HTTP 404 (1) | repair_then_reconfirm |

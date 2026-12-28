@@ -1527,7 +1527,7 @@
 | pending_confirmation | 2026-12-26 | 国际能源网 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
 | pending_confirmation | 2026-12-27 | RecyclingInside—Recycling & Waste News | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
 | pending_confirmation | 2026-12-27 | Supply Chain Digital | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
-| pending_confirmation | 2026-12-27 | scitechdaily | 检测到 8 篇正文不完整或混入页面模板/导航内容；类型：rss_excerpt_only，请检查正文选择器和内容质量规则 | - |
+| pending_confirmation | 2026-12-27 | scitechdaily | 检测到 8 篇正文不完整或混入页面模板/导航内容，请检查正文选择器和内容质量规则 | - |
 | pending_confirmation | 2026-12-27 | 中国核电信息网-国内 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
 | pending_confirmation | 2026-12-27 | 中国核电信息网-国际 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
 | pending_confirmation | 2026-12-27 | 北极星储能网 | 未发现任何候选文章，优先检查列表/RSS 地址、页面结构、选择器或站点可达性 | - |
